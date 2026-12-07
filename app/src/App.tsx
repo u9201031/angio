@@ -4,7 +4,8 @@ import { loadCases2, loadManifestMedia, loadNotes, loadPearls, loadRules } from 
 import type { Case2, DiseaseId, MediaItem, NoteText, Pearl } from './types'
 import { MediaGrid } from './components/MediaGrid'
 import { MediaLightbox } from './components/MediaLightbox'
-import { PatientList, PlistTable, type PRow } from './components/PatientList'
+import { PatientList, type PRow } from './components/PatientList'
+import { CaseView, short } from './components/CaseView'
 import './App.css'
 import './v2.css'
 
@@ -21,8 +22,6 @@ const DISEASES: { id: DiseaseId; label: string; rule?: string }[] = [
   { id: 'other', label: 'Other' },
 ]
 type Tab = DiseaseId | 'search' | 'pearls' | 'media' | 'plist'
-const GROUPS: [string, string][] = [['MRN', '病歷號相符'], ['same', '同日'], ['near', '鄰近日（±7天）']]
-const short = (d: string) => d.replace(/^(Microcath|Guide|Closure|Hemostasis|FD|Stent): /, (_m, p) => (p === 'FD' ? 'FD ' : ''))
 
 function Md({ text }: { text: string }) {
   return (
@@ -37,88 +36,6 @@ function Md({ text }: { text: string }) {
   )
 }
 
-const STK: Record<string, string> = { sheath: '鞘', guide: '導引/中間', aspiration: '抽吸導管', retriever: '取栓支架', micro: '微導管', wire: '導絲', implant: '植入', embolic: '栓塞', balloon: '球囊', drug: '藥物', closure: '止血' }
-
-function Summary({ c }: { c: Case2 }) {
-  const out = c.impression || c.outcome || c.merged[0]?.outcome || ''
-  return (
-    <div className="sum">
-      <div className="sum__row">
-        <b>{c.date || '日期不明'}</b>
-        <span className="mono">MRN {c.mrn || '未記載'}</span>
-        <span className="sum__id">{c.id}</span>
-        {c.flags.length > 0 && <span className="warn" title={c.flags.join('；')}>⚠️ {c.flags.length}</span>}
-      </div>
-      <div className="sum__dx">{c.dx || c.impression.split('\n')[0] || '（未記載診斷）'}</div>
-      <div className="sum__row small">
-        {c.treatment && <span>治療：{c.treatment}</span>}
-        {c.approach.length > 0 && <span>途徑：{c.approach.join('、')}</span>}
-      </div>
-      {c.devices.length > 0 && <div className="chips">{c.devices.map((d) => <span key={d} className="dchip">{short(d)}</span>)}</div>}
-      {c.stack && <div className="stack">{c.loc && <span className="small">位置：{c.loc}{c.ap2 ? '｜' + c.ap2 : ''}</span>}
-        {Object.entries(STK).map(([k, lab]) => { const v = c.stack![k]; return Array.isArray(v) && v.length > 0 ? <span key={k} className="stk"><i>{lab}</i>{v.map((d) => <button key={d} className="dchip link" title="篩選使用此器材的病例" onClick={() => window.dispatchEvent(new CustomEvent('angio-dev', { detail: d }))}>{d}</button>)}</span> : null })}
-        {c.stack.size && <span className="small">尺寸：{c.stack.size}</span>}</div>}
-      {out && <div className="sum__out"><b>結果/IMP：</b>{out}</div>}
-    </div>
-  )
-}
-
-function CaseView({ c, media, notes, onMedia, prev, next, go, compact, plist }: {
-  plist: PRow[]
-  c: Case2; media: Map<string, MediaItem>; notes: Map<string, NoteText>
-  onMedia: (items: MediaItem[], i: number) => void
-  prev?: Case2; next?: Case2; go: (id: string) => void; compact?: boolean
-}) {
-  const imgs = c.supp.images.map((r) => ({ r, m: media.get(r.key!) })).filter((x) => x.m) as { r: Case2['supp']['images'][0]; m: MediaItem }[]
-  const items = imgs.map((x) => x.m)
-  return (
-    <article className="cv">
-      <div className="cv__sticky"><Summary c={c} />
-          {!compact && (
-        <div className="cv__nav">
-          <button disabled={!prev} onClick={() => prev && go(prev.id)}>‹ 上一例{prev ? ` ${prev.date}` : ''}</button>
-          <button disabled={!next} onClick={() => next && go(next.id)}>{next ? `${next.date} ` : ''}下一例 ›</button>
-        </div>
-      )}
-      </div>
-      {imgs.length > 0 && (
-        <div className="strip">
-          {imgs.map(({ r, m }, i) => (
-            <button key={m.id} className="strip__it" onClick={() => onMedia(items, i)}>
-              {m.kind === 'image' ? <img src={m.url} loading="lazy" alt="" /> : <video src={m.url} muted preload="metadata" />}
-              <span className={`tag tag--${r.group}`}>{r.group === 'MRN' ? 'MRN' : r.label}</span>
-            </button>
-          ))}
-        </div>
-      )}
-      {c.text ? (
-        <section className="cv__text"><h4>掃描報告（OCR{c.pages > 1 ? `，${c.pages} 頁` : ''}）</h4><pre>{c.text}</pre></section>
-      ) : (
-        <section className="cv__text"><h4>筆記病例（無掃描報告）</h4></section>
-      )}
-      {c.merged.length > 0 && (
-        <details className="cv__fold" open={c.kind === 'note'}>
-          <summary>舊筆記病例 {c.merged.map((m) => m.id.toUpperCase()).join('、')}</summary>
-          {c.merged.map((m) => <div key={m.id} className="mg"><b>{m.id.toUpperCase()}</b> {m.date} MRN {m.mrnRaw}<br />診斷：{m.dx}<br />治療：{m.tx}{m.devices && <><br />器材：{m.devices}</>}{m.outcome && <><br />結果：{m.outcome}</>}</div>)}
-        </details>
-      )}
-      {GROUPS.map(([g, label]) => {
-        const ns = c.supp.notes.filter((r) => r.group === g)
-        if (!ns.length) return null
-        return (
-          <details key={g} className="cv__fold" open={g === 'MRN'}>
-            <summary>補充筆記・{label}（{ns.length}）</summary>
-            {ns.map((r) => { const n = notes.get(r.id!); return n && (
-              <details key={r.id} className="note"><summary><span className={`tag tag--${r.group}`}>{r.label}</span> {n.title}（{n.date}）</summary><pre>{n.text}</pre></details>) })}
-          </details>
-        )
-      })}
-      {c.plist.length > 0 && <details className="cv__fold" open><summary>病人清單紀錄（{c.plist.length}）</summary><PlistTable rows={c.plist.map((i) => plist[i]).filter(Boolean)} onOpenCase={go} /></details>}
-      {c.links.length > 0 && <div className="chips">相關病例：{c.links.map((l) => <button key={l.id} className="dchip link" onClick={() => go(l.id)}>{l.id} {l.label}</button>)}</div>}
-    </article>
-  )
-}
-
 export default function App() {
   const [cases, setCases] = useState<Case2[]>([])
   const [media, setMedia] = useState<MediaItem[]>([])
@@ -129,8 +46,6 @@ export default function App() {
   const [plDis, setPlDis] = useState('all')
   const [tab, setTab] = useState<Tab>('aneurysm')
   const [sel, setSel] = useState<string | null>(null)
-  const [cmp, setCmp] = useState<string[]>([])
-  const [cmpMode, setCmpMode] = useState(false)
   const [q, setQ] = useState('')
   const [combos, setCombos] = useState<Record<string, { top: { stack: string; n: number; ids: string }[]; rows: { loc: string; n: number; ap: string; stack: string; ids: string }[]; pairs: string[] }>>({})
   const [lb, setLb] = useState<{ items: MediaItem[]; index: number } | null>(null)
@@ -156,10 +71,11 @@ export default function App() {
   const si = selected ? sibs.findIndex((c) => c.id === selected.id) : -1
   const go = (id: string) => { const c = cases.find((x) => x.id === id); if (c) { setSel(id); setTab(c.disease); history.replaceState(null, '', '#case=' + id); window.scrollTo({ top: 0 }) } }
   const legacyMap = useMemo(() => { const m = new Map<string, string>(); cases.forEach((c) => c.merged.forEach((l) => m.set(l.id, c.id))); return m }, [cases])
-  const toggleCmp = (id: string) => setCmp((p) => (p.includes(id) ? p.filter((x) => x !== id) : p.length >= 3 ? p : [...p, id]))
-  const switchTab = (t: Tab) => { if (DISEASES.some((d) => d.id === t)) setPlDis(t); else if (t === 'plist' && tab === 'plist') setPlDis('all'); setTab(t); setSel(null); setCmpMode(false); setCmp([]) }
+  const switchTab = (t: Tab) => { if (DISEASES.some((d) => d.id === t)) setPlDis(t); else if (t === 'plist' && tab === 'plist') setPlDis('all'); setTab(t); setSel(null) }
   const dRule = DISEASES.find((d) => d.id === tab)?.rule
   const ruleKey = dRule ? Object.keys(ruleSecs).find((k) => k.startsWith(dRule)) : undefined
+  const selRule = selected ? DISEASES.find((d) => d.id === selected.disease)?.rule : undefined
+  const selRuleKey = selRule ? Object.keys(ruleSecs).find((k) => k.startsWith(selRule)) : undefined
   const learn = notes.filter((n) => !n.case)
 
   return (
@@ -184,14 +100,8 @@ export default function App() {
           <>
             <button className="back" onClick={() => setSel(null)}>← 回列表</button>
             <CaseView plist={plist} c={selected} media={mediaMap} notes={noteMap} onMedia={(items, index) => setLb({ items, index })}
-              prev={sibs[si - 1]} next={sibs[si + 1]} go={go} />
-          </>
-        ) : cmpMode && cmp.length > 1 ? (
-          <>
-            <button className="back" onClick={() => setCmpMode(false)}>← 結束比較</button>
-            <div className={`cmp cmp--${cmp.length}`}>
-              {cmp.map((id) => { const c = cases.find((x) => x.id === id)!; return <CaseView plist={plist} key={id} c={c} compact media={mediaMap} notes={noteMap} onMedia={(items, index) => setLb({ items, index })} go={go} /> })}
-            </div>
+              prev={sibs[si - 1]} next={sibs[si + 1]} go={go}
+              rule={selRuleKey ? { key: selRuleKey, text: <Md text={ruleSecs[selRuleKey]} /> } : undefined} />
           </>
         ) : (tab === 'search' || isDis) ? (
           <>
@@ -204,16 +114,9 @@ export default function App() {
             {isDis && !ruleKey && <p className="hint">此類別目前只有舊筆記病例，沒有掃描報告，所以沒有規則歸納。</p>}
             {tab === 'search' && <p className="hint">{q.startsWith('dev:') ? `使用器材「${q.slice(4)}」` : `搜尋「${q}」`}：病例 {hits.length}・筆記 {noteHits.length}・圖片 {mediaHits.length}</p>}
             {isDis && <p className="hint">病人清單中此類 {plist.filter((r) => r.disease === tab).length} 筆 <button className="dchip link" onClick={() => { setTab('plist'); setPlDis(tab) }}>查看</button></p>}
-            {isDis && list.length > 1 && (
-              <div className="cmpbar">比較模式：勾選 2–3 例（已選 {cmp.length}）
-                <button disabled={cmp.length < 2} onClick={() => setCmpMode(true)}>並排比較</button>
-                {cmp.length > 0 && <button onClick={() => setCmp([])}>清除</button>}
-              </div>
-            )}
             <ol className="tl">
               {list.map((c) => (
-                <li key={c.id} className={cmp.includes(c.id) ? 'picked' : ''}>
-                  {isDis && <input type="checkbox" aria-label="比較" checked={cmp.includes(c.id)} onChange={() => toggleCmp(c.id)} />}
+                <li key={c.id}>
                   <button className="card" onClick={() => go(c.id)}>
                     <div className="card__top"><b>{c.date || '—'}</b><span className="mono">{c.mrn || 'MRN?'}</span><span className="sum__id">{c.id}</span>
                       {c.supp.notes.length > 0 && <span className="badge">📝{c.supp.notes.length}</span>}
