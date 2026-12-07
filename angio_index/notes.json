@@ -528,6 +528,22 @@
   "category": "06_pediatric"
  },
  {
+  "id": "N72",
+  "title": "#angio 2026/11/09",
+  "date": "2026-11-09",
+  "case": null,
+  "text": "2026/11/09\n\n副中腦動脈（Accessory MCA）與雙重中腦動脈（Duplicated MCA）是兩種常見的先天性顱內血管變異。兩者最核心的區別在於血管的起源位置（Origin）不同：副中腦動脈起源於前腦動脈（ACA），而雙重中腦動脈則起源於內頸動脈（ICA）的頂端分叉處。\n\n對比表：\n・血管起源｜Accessory MCA：ACA 的 A1 或 A2 段｜Duplicated MCA：ICA 的分叉處（與主 MCA 平行）\n・主要供血區域｜Accessory MCA：大腦前額葉（Anterior frontal lobe）｜Duplicated MCA：大腦顳極與前顳葉（Temporopolar / Anterior temporal lobe）\n・胚胎發育起源｜Accessory MCA：可能是早期穿通支（Perforators）的殘留｜Duplicated MCA：早期大腦血管叢融合不完全所致\n・常見臨床關聯｜Accessory MCA：較常伴隨前交通動脈（AComA）動脈瘤｜Duplicated MCA：在血管分叉處因血流剪力較易形成動脈瘤\n・盛行率｜Accessory MCA：約 0.3% - 4.0%（臨床上相對稍多見）｜Duplicated MCA：約 0.2% - 2.9%\n\n💡 臨床與手術意義\n這兩種血管變異本身通常是良性的（多在健檢或因其他原因做 MRI/腦血管攝影時意外發現），但對於神經外科手術或微創介入治療（如血栓溶解、動脈瘤夾閉）至關重要。若術前未能透過影像明確區分這兩種變異，手術中可能會誤將這類變異血管當成正常的側支循環或一般穿通支，進而增加誤傷主要供血血管的風險。",
+  "category": "07_unclassified_general"
+ },
+ {
+  "id": "N73",
+  "title": "#angio 2026/11/23",
+  "date": "2026-11-23",
+  "case": null,
+  "text": "2026/11/23\n\n11/27\n12/11\n\nM1 middle ca\n92086103 77/M\n\nTrapping VA\n5fr envoy headway 21\n\n塞到dissection的proximal point\nRecheck用 micro 打contract 不要從guiding打 會把dissection變大\nVA Dissection with SAH Trapping or stenting\n\nProximal migration\n一開始勾outside inside through 原本FD\n換 17 勾 勾完再exchange to headway21",
+  "category": "01_aneurysm"
+ },
+ {
   "id": "R1",
   "title": "規則歸納：Dural AVF（12 例）",
   "date": "2026-10-28",
