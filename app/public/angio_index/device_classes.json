@@ -1,0 +1,730 @@
+{
+ "updated": "2026-12-07",
+ "intro": "分類依據：製造商 IFU／產品頁與同儕審查文獻；每個器材附來源。「待確認」代表無法由上述來源證實，或病例文字沒有明寫型號。",
+ "fd": [
+  {
+   "id": "vantage",
+   "name": "Pipeline Vantage",
+   "maker": "Medtronic",
+   "dft": true,
+   "wires": "48 條 DFT 線（CoCr 外層＋Pt 內芯，2.5–3.5 mm 尺寸）",
+   "vis": "DFT：每條線都含 Pt 內芯，全長可見",
+   "coat": "Shield Technology（phosphorylcholine 抗血栓表面）",
+   "deliv": "2.5–3.5 mm：0.021\" 微導管（Phenom 21）；更大尺寸 0.027\"",
+   "resh": "易 resheath（Vanguard 研究：較前代更好 resheath；85% 病例只用 biaxial）；釋放為 ePTFE sleeve 前端釋放（較薄）",
+   "cases": [
+    "P035",
+    "P043",
+    "P048",
+    "P052",
+    "P065",
+    "P066",
+    "P067",
+    "P071"
+   ],
+   "tbc": [
+    "較大尺寸（>3.5 mm）的線數/結構未逐項核對 IFU，以官方 IFU 為準"
+   ],
+   "src": [
+    {
+     "t": "AJNR 2024 Pipeline Flex & Vantage with Shield",
+     "u": "https://www.ajnr.org/content/45/10/1488",
+     "k": "jr"
+    },
+    {
+     "t": "JNIS Vanguard 研究",
+     "u": "https://jnis.bmj.com/content/17/e1/e166",
+     "k": "jr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "p64mw",
+   "name": "p64 MW / p64 MW HPC（含 p48 MW、p48 LITE）",
+   "maker": "phenox",
+   "dft": true,
+   "wires": "nitinol 外層＋Pt 內芯（DFT）",
+   "vis": "DFT：全長可見",
+   "coat": "HPC 版：hydrophilic polymer coating；MW 無 HPC 版為裸支架",
+   "deliv": "p64 MW / p48 MW：0.021\" 微導管（如 Headway 21、Phenom 21）；p48 LITE 較小徑",
+   "resh": "可 resheath（至釋放標記前）；遠端可獨立移動的輸送線；friction-lock 機械釋放",
+   "cases": [
+    "P037",
+    "P044",
+    "P046",
+    "P049",
+    "P054",
+    "P059",
+    "P068"
+   ],
+   "casesTbc": [
+    "P038",
+    "C01"
+   ],
+   "tbc": [
+    "P038 只寫「FD p64」、C01 只寫「FD DFT 64」→ 是否為 MW（DFT）版待確認",
+    "p48 LITE 導管尺寸未逐項核對"
+   ],
+   "src": [
+    {
+     "t": "phenox p64 MW/p48 MW IFU",
+     "u": "https://phenox.net/international/uploads/KIF/pFMD-KIF-0057C_v2.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "phenox 官方檔案",
+     "u": "https://phenox.net/international/?arm_dd_file=559&arm_file_id=0&arm_obdb=1",
+     "k": "mfr"
+    },
+    {
+     "t": "PMC13294538",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13294538/",
+     "k": "jr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "derivo",
+   "name": "Derivo / Derivo 2 / Derivo 2heal",
+   "maker": "Acandis",
+   "dft": true,
+   "wires": "nitinol＋Pt 內芯的複合線（DFT）",
+   "vis": "DFT：全長可見",
+   "coat": "Derivo 2heal：HEAL（fibrin＋heparin）表面；Derivo 2 為電解拋光表面",
+   "deliv": "依尺寸用 0.0165\"–0.039\" 微導管（例：NeuroSlider 39 / XT-27）",
+   "resh": "釋放與 resheath 機制細節未逐項核對",
+   "cases": [
+    "P040",
+    "P041"
+   ],
+   "casesTbc": [
+    "P070",
+    "P005"
+   ],
+   "tbc": [
+    "P070 只寫「Dervio」、P005 為 OCR 辨識（FD: Derivo）→ 世代待確認",
+    "resheath/釋放機制待確認"
+   ],
+   "src": [
+    {
+     "t": "Acandis Derivo 2heal",
+     "u": "https://acandis.com/en/haemorrhagic-stroke/derivo-2heal-embolisation-device/",
+     "k": "mfr"
+    },
+    {
+     "t": "Acandis Derivo 2",
+     "u": "https://acandis.com/en/haemorrhagic-stroke/derivo-2-embolisation-device/",
+     "k": "mfr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "vista",
+   "name": "Silk Vista / Silk Vista Baby",
+   "maker": "Balt",
+   "dft": true,
+   "wires": "48 條線，Pt 內芯（DFT）",
+   "vis": "DFT：全長可見",
+   "coat": "未見官方描述 → 待確認",
+   "deliv": "Silk Vista：0.021\" 級（導管型號待確認）；Vista Baby：0.017\"（Headway 17）",
+   "resh": "可 resheath（IFU：可完整 resheath 一次，至 recapture limit 標記前）",
+   "cases": [],
+   "casesTbc": [
+    "P039"
+   ],
+   "tbc": [
+    "P039 寫「VB SILK 2.2*15mm」→ 推定為 Silk Vista Baby（2.25 mm 尺寸），未明寫",
+    "表面處理待確認"
+   ],
+   "src": [
+    {
+     "t": "PMC9131493 Silk Vista Baby",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9131493/",
+     "k": "jr"
+    },
+    {
+     "t": "NHS 供應鏈 Silk Vista IFU",
+     "u": "https://media.supplychain.nhs.uk/media/documents/FRM14951/Marketing/90341_FRM14951_1.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "pflex",
+   "name": "Pipeline Flex（含 Shield）",
+   "maker": "Medtronic",
+   "dft": false,
+   "wires": "48 條：36 條 CoCr＋12 條 Pt-W（分開的 marker 線）",
+   "vis": "非 DFT：僅 Pt-W 線可見，網目其餘 CoCr 較不顯影",
+   "coat": "Flex with Shield：phosphorylcholine 表面（Flex 未加 Shield 版為裸）",
+   "deliv": "0.027\" 微導管（Phenom 27 / Marksman）",
+   "resh": "可 resheath（Flex 起；次數與標記限制以 IFU 為準）",
+   "cases": [
+    "P009",
+    "P034",
+    "P036",
+    "P042",
+    "P047",
+    "P050",
+    "P052",
+    "P057",
+    "P060",
+    "P062",
+    "P064",
+    "P069"
+   ],
+   "tbc": [
+    "P036/P042 為 S/P 追蹤報告（非手術當天）"
+   ],
+   "src": [
+    {
+     "t": "Medtronic Pipeline Flex with Shield",
+     "u": "https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/neurovascular/aneurysm-flow-diverters/pipeline-flex-with-shield-technology.html",
+     "k": "mfr"
+    },
+    {
+     "t": "Medtronic Shield Technology",
+     "u": "https://www.medtronic.com/en-us/e/healthcare-professionals/neurological/pipeline-flow-diverter/shield-technology.html",
+     "k": "mfr"
+    },
+    {
+     "t": "PMC10973566",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973566/",
+     "k": "jr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "surpass",
+   "name": "Surpass Evolve / Elite（Streamline 為前代）",
+   "maker": "Stryker",
+   "dft": false,
+   "wires": "Evolve／Elite：64 線，CoCr 結構線＋Pt-W marker 線（Elite：pure CoCr 結構線）；Streamline 為 72/96 線",
+   "vis": "非 DFT：以 Pt-W 線顯影",
+   "coat": "Elite：BioStealth surface modification；Evolve：官方頁未見塗層描述",
+   "deliv": "0.027\" Excelsior XT-27（官方頁）；不鏽鋼輸送線",
+   "resh": "Elite：較硬 resheath pad，可 resheath；Evolve 的 resheath 限制未核對",
+   "cases": [
+    "P051"
+   ],
+   "casesTbc": [
+    "P072"
+   ],
+   "tbc": [
+    "P072 寫「FD (Elite 4*17mm)」＋「X7-27」微導管（OCR）→ 推定為 Surpass Elite，未明寫",
+    "Evolve resheath 限制待確認"
+   ],
+   "src": [
+    {
+     "t": "Stryker Surpass Evolve",
+     "u": "https://www.stryker.com/us/en/neurovascular/products/surpass-evolve.html",
+     "k": "mfr"
+    },
+    {
+     "t": "Stryker Surpass Elite",
+     "u": "https://www.stryker.com/us/en/neurovascular/products/surpass-elite.html",
+     "k": "mfr"
+    },
+    {
+     "t": "JNIS Surpass Evolve",
+     "u": "https://jnis.bmj.com/content/13/1/54",
+     "k": "jr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "fred",
+   "name": "FRED / FRED X / FRED Jr",
+   "maker": "MicroVention (Terumo)",
+   "dft": false,
+   "wires": "雙層 nitinol 編織（內支架層＋外層），tantalum 作顯影",
+   "vis": "非 DFT：tantalum marker，外層兩端為 flared 顯影",
+   "coat": "FRED X：X Technology 奈米級表面處理（IFU：surface treated nitinol）；FRED 無",
+   "deliv": "Headway 21（小徑）/ Headway 27（≥3.5 mm）；FRED X IFU：Headway 27 相容",
+   "resh": "可 recapture/resheath（有 recapture limit，未完全釋放前；IFU 法文版約 75% 長度）",
+   "cases": [],
+   "tbc": [
+    "FRED Jr 細節未核對"
+   ],
+   "src": [
+    {
+     "t": "Terumo Neuro FRED X",
+     "u": "https://www.terumoneuro.com/products/fred-x",
+     "k": "mfr"
+    },
+    {
+     "t": "FRED X IFU（法文/英文）",
+     "u": "https://assets.ctfassets.net/ka7vsj9fzri4/4GuxfJ8Q33RWj12D28JnO7/b3a5c2b46f02257293a67fd5f61f5caf/IFU100337_Rev._A_FREDX__MDR_.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "p64",
+   "name": "p64（原版，非 MW）／p48",
+   "maker": "phenox",
+   "dft": false,
+   "wires": "64 條 nitinol＋2 條 Pt 螺旋纏繞線（近端 8 個 Pt marker）",
+   "vis": "非 DFT：僅 Pt 線與 marker",
+   "coat": "無（HPC 版為後續）",
+   "deliv": "0.027\" 微導管",
+   "resh": "機械釋放；resheath 限制未逐項核對",
+   "cases": [],
+   "tbc": [
+    "您的病例皆為 p64 MW（DFT）或未註明；原版 p64 無病例",
+    "resheath 限制待確認"
+   ],
+   "src": [
+    {
+     "t": "phenox p64 IFU",
+     "u": "https://phenox.net/international/uploads/KIF/pFMD-KIF-0057C_v2.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "silk",
+   "name": "Silk / Silk+",
+   "maker": "Balt",
+   "dft": false,
+   "wires": "nitinol 編織＋Pt 線/線圈 marker",
+   "vis": "非 DFT：Pt 線可見",
+   "coat": "無/未見官方描述",
+   "deliv": "Silk+：0.021\"（Vasco+21）；原 Silk：0.027\" 級",
+   "resh": "可 resheath（有限制）",
+   "cases": [],
+   "tbc": [
+    "Silk（舊版）導管尺寸與 resheath 限制未逐項核對"
+   ],
+   "src": [
+    {
+     "t": "PMC9131493",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9131493/",
+     "k": "jr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  },
+  {
+   "id": "tubridge",
+   "name": "Tubridge",
+   "maker": "MicroPort",
+   "dft": false,
+   "wires": "≥3.5 mm：62 條 nitinol＋2 條 Pt-Ir；<3.5 mm：46 條 nitinol＋2 條 Pt-Ir",
+   "vis": "非 DFT：2 條 Pt-Ir 線可見",
+   "coat": "未見描述",
+   "deliv": "0.029\" ID 微導管（論文）；J 形輸送線尖端",
+   "resh": "中點 marker 前可回收（retract until midpoint）",
+   "cases": [],
+   "tbc": [
+    "台灣臨床可及性待確認",
+    "此為論文（2014）資料，現行型號待確認"
+   ],
+   "src": [
+    {
+     "t": "AJNR 2014 Tubridge",
+     "u": "https://www.ajnr.org/content/35/12/2326",
+     "k": "jr"
+    },
+    {
+     "t": "AJNR 2024 FD design primer (DFT 分類表)",
+     "u": "https://www.ajnr.org/content/45/4/365",
+     "k": "jr"
+    }
+   ]
+  }
+ ],
+ "bal": [
+  {
+   "id": "hyper",
+   "name": "HyperGlide / HyperForm",
+   "maker": "Medtronic (ev3)",
+   "purge": "single",
+   "design": "compliant",
+   "lumen": "單腔；導絲封住遠端 → 才能充盈",
+   "wire": "0.010\"（HyperForm 附 X-Pedion 0.010\"；其他 0.010\" 導絲可能自行洩氣）",
+   "note": "remodeling 用；順應型，貼合 neck 變形（pouting）；DMSO 相容",
+   "cases": [
+    "P009"
+   ],
+   "tbc": [],
+   "src": [
+    {
+     "t": "FDA 510(k) K100063",
+     "u": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/K100063.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "Neurotool primer（二手）",
+     "u": "https://www.neurotool.org/primer.html",
+     "k": "2nd"
+    }
+   ]
+  },
+  {
+   "id": "transform",
+   "name": "TransForm C / SC",
+   "maker": "Stryker",
+   "purge": "single",
+   "design": "compliant+super",
+   "lumen": "單腔；導絲封住遠端",
+   "wire": "可用 0.014\"（如 Synchro-14）",
+   "note": "C = Compliant（3–5 mm）；SC = Super Compliant（3–7 mm）",
+   "cases": [],
+   "tbc": [],
+   "src": [
+    {
+     "t": "Stryker TransForm DFU",
+     "u": "https://www.stryker.com/content/dam/stryker/neurovascular/products/transform-occlusion-balloon-catheter/resources/TransForm_DFU_US_Jun14.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "Neurotool primer（二手）",
+     "u": "https://www.neurotool.org/primer.html",
+     "k": "2nd"
+    }
+   ]
+  },
+  {
+   "id": "eclipse",
+   "name": "Eclipse（原版單腔）",
+   "maker": "Balt",
+   "purge": "single",
+   "design": "super",
+   "lumen": "單腔；導絲須超出遠端才能充盈",
+   "wire": "0.014\"",
+   "note": "Balt 稱 hyper-compliant；4–6 mm",
+   "cases": [],
+   "casesTbc": [
+    "P030"
+   ],
+   "tbc": [
+    "P030 寫「Eclipse 7*12mm」，未註明是單腔 Eclipse 或 Eclipse 2L → 待確認"
+   ],
+   "src": [
+    {
+     "t": "Balt Eclipse/Copernic 技術頁（NHS 供應鏈）",
+     "u": "https://media.supplychain.nhs.uk/media/documents/FRJ26744/Marketing/85068_FRJ26744.pdf",
+     "k": "mfr"
+    }
+   ]
+  },
+  {
+   "id": "copernic",
+   "name": "Copernic / Copernic RC",
+   "maker": "Balt",
+   "purge": "single",
+   "design": "compliant",
+   "lumen": "單腔；導絲封住遠端；導絲勿回抽超過 30 cm",
+   "wire": "0.014\"（Traxcess）或 0.012\"/0.014\" Hybrid",
+   "note": "RC：較大較長（至 10 mm × 80 mm），保護靜脈竇（dAVF 栓塞）；詳細順應性標示待確認",
+   "cases": [],
+   "tbc": [
+    "順應性標示（compliant/hyper）未核對"
+   ],
+   "src": [
+    {
+     "t": "Balt Copernic 技術文件",
+     "u": "https://baltgroup.com/wp-content/uploads/Copernic_CopernicRC.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "Neurotool primer（二手）",
+     "u": "https://www.neurotool.org/primer.html",
+     "k": "2nd"
+    }
+   ]
+  },
+  {
+   "id": "scepter",
+   "name": "Scepter C / XC（Mini 為更小型）",
+   "maker": "Terumo (MicroVention)",
+   "purge": "dual",
+   "design": "compliant+super",
+   "lumen": "雙腔；獨立充盈腔，遠端有 air-purge hole",
+   "wire": "0.014\"（可抽回導絲、可釋放相容的 coil/低剖面 stent）",
+   "note": "C = compliant（4×10 / 4×15 / 4×20）；XC = extra compliant（4×11，IFU 表格）。DMSO 相容。",
+   "cases": [
+    "P031",
+    "P085",
+    "C14"
+   ],
+   "casesTbc": [
+    "C08"
+   ],
+   "tbc": [
+    "依尺寸對應：4×10 = C（P031、C14）；4×11 = XC（P085）；C08 只寫 Scepter，型號待確認"
+   ],
+   "src": [
+    {
+     "t": "Scepter C/XC IFU",
+     "u": "https://assets.ctfassets.net/ka7vsj9fzri4/67Ughn2Vs6441sTO9Q2AWm/2011522ff2a9333d297c601b2cbd604f/Scepter_C__XC_IFU100302A.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "Terumo Scepter",
+     "u": "https://www.terumoneuro.com/products/scepter",
+     "k": "mfr"
+    }
+   ]
+  },
+  {
+   "id": "eclipse2l",
+   "name": "Eclipse 2L / Copernic 2L",
+   "maker": "Balt",
+   "purge": "dual",
+   "design": "super",
+   "lumen": "雙腔；獨立充盈腔，遠端 purge 孔",
+   "wire": "0.014\"",
+   "note": "6 mm 直徑，7–20 mm 長；DMSO 相容；可輸送低剖面 stent",
+   "cases": [],
+   "casesTbc": [
+    "P030"
+   ],
+   "tbc": [
+    "P030 是否為 2L 待確認"
+   ],
+   "src": [
+    {
+     "t": "Balt Eclipse 2L",
+     "u": "https://baltgroup.com/wp-content/uploads/Eclipse-2L.pdf",
+     "k": "mfr"
+    }
+   ]
+  },
+  {
+   "id": "gateway",
+   "name": "Gateway PTA",
+   "maker": "Stryker",
+   "purge": "pta",
+   "design": "semi",
+   "lumen": "coaxial 同軸 over-the-wire：外腔充盈、內腔走導絲（≤0.014\"）",
+   "wire": "≤0.014\"",
+   "note": "半順應（brochure：semi-compliant），標稱壓 6 atm、建議選血管直徑約 80%；順應性數據：3.0 mm 球囊由 1 atm 2.77 mm 至 12 atm 3.28 mm（FDA HDE 表）；顱內 ICAD 前擴張",
+   "cases": [
+    "P050",
+    "P085",
+    "P092",
+    "P099"
+   ],
+   "tbc": [],
+   "src": [
+    {
+     "t": "Stryker Wingspan 簡介（semi-compliant）",
+     "u": "https://fastcdn.pro/filegallery/mavarabahar.com/Neurology/stent/Wingspan_Stent_System/Wingspan.pdf",
+     "k": "2nd"
+    },
+    {
+     "t": "FDA HDE H050001（Gateway 說明與順應表）",
+     "u": "https://www.accessdata.fda.gov/cdrh_docs/pdf5/H050001c.pdf",
+     "k": "mfr"
+    },
+    {
+     "t": "Wingspan/Gateway DFU",
+     "u": "https://www.stryker.com/content/dam/stryker/neurovascular/products/wingspan-stent-system/resources/Wingspan-Gateway_DFU_US_Mar19.pdf",
+     "k": "mfr"
+    }
+   ]
+  },
+  {
+   "id": "sterling",
+   "name": "Sterling Monorail（200 cm）",
+   "maker": "Boston Scientific",
+   "purge": "pta",
+   "design": "semi",
+   "lumen": "rapid-exchange 同軸：外腔充盈",
+   "wire": "0.014\" 或 0.018\"",
+   "note": "IFU：semi-compliant；標稱壓 6 atm，RBP 14 atm；用於頸動脈 post-stent PTA",
+   "cases": [
+    "P087",
+    "P089",
+    "P090",
+    "P091",
+    "P093",
+    "P100"
+   ],
+   "tbc": [],
+   "src": [
+    {
+     "t": "Sterling 200 cm IFU",
+     "u": "https://www.bostonscientific.com/content/dam/elabeling/pi/sterling_200cm/51640686-01A_STERLING_200CM_MR_IFU_ML_s.pdf",
+     "k": "mfr"
+    }
+   ]
+  },
+  {
+   "id": "ryurei",
+   "name": "Ryurei",
+   "maker": "Terumo",
+   "purge": "pta",
+   "design": "semi",
+   "lumen": "冠狀動脈 PTCA 球囊（RX/OTW 型式未核對）",
+   "wire": "0.014\"",
+   "note": "以冠狀動脈 PTCA 為適應症 → 顱內使用屬 off-label；P098 於 10 atm 破裂",
+   "cases": [
+    "C10",
+    "P045",
+    "P051",
+    "P054",
+    "P070",
+    "P083",
+    "P088",
+    "P098"
+   ],
+   "tbc": [
+    "順應性分級（semi-compliant）以 Terumo 產品頁為準，IFU 全文未核對",
+    "顱內 off-label 適應症狀態待確認"
+   ],
+   "src": [
+    {
+     "t": "Terumo Ryurei",
+     "u": "https://www.terumo-europe.com/en/interventional-systems/products/product-type/balloon-catheters/ryurei-ptca-dilatation-catheter",
+     "k": "mfr"
+    }
+   ]
+  },
+  {
+   "id": "nc",
+   "name": "NC / coronary 球囊（品名未註明）",
+   "maker": "未註明",
+   "purge": "pta",
+   "design": "nc?",
+   "lumen": "未註明",
+   "wire": "未註明",
+   "note": "資料只寫「Balloon: NC/coronary」",
+   "cases": [],
+   "casesTbc": [
+    "P076",
+    "P079"
+   ],
+   "tbc": [
+    "品名、順應性皆待確認（取栓病例）"
+   ],
+   "src": []
+  }
+ ],
+ "purge": [
+  {
+   "h": "單腔、導絲封住（HyperGlide/HyperForm、TransForm、Eclipse、Copernic）",
+   "steps": [
+    "50–70% 顯影劑:生理食鹽水，5 mL 注射器接 RHV 充盈孔，先正向沖滿整個管腔排氣",
+    "導絲先停在遠端密封處近側，再沖洗一次；之後把導絲推出尖端 → 導絲才是遠端封口",
+    "水下做 test inflation 至標稱壓，檢查氣泡；以抽吸（負壓）洩氣，尖端須在水下",
+    "換 1 mL 注射器（約 2/3 滿）＋ one-way tap/flow switch，注意不可帶入氣泡"
+   ],
+   "pits": [
+    "導絲不可回抽到尖端近側：血液會進入球囊腔、或氣體進入",
+    "只能用指定導絲（HyperForm 0.010\"）；用錯導絲可能自行洩氣",
+    "洩氣靠注射器負壓，不是抽導絲（Copernic：導絲勿抽出超過 30 cm）",
+    "不能用空氣充盈；球囊要保持濕潤"
+   ]
+  },
+  {
+   "h": "雙腔、獨立充盈與 purge（Scepter、Eclipse 2L）",
+   "steps": [
+    "5 mL 注射器接導絲導引器/鈍針，由深處往淺處填滿充盈孔",
+    "拿住球囊近端充盈塞，尖端朝上垂直，慢慢注入（約 60 秒），直到空氣由遠端 air-purge hole 排出",
+    "球囊整個充滿後檢查氣泡；殘氣就垂直持握再注",
+    "洩氣：尖端泡在顯影劑/食鹽水中抽吸；再換 1 mL 注射器＋flow switch"
+   ],
+   "pits": [
+    "注射太快 → 球囊可能破裂（IFU 警告）",
+    "purge 時不可傾斜，顯影劑到 purge 孔、空氣排完前尖端要保持朝上",
+    "尖端未浸入液體時不要洩氣（會吸入空氣）",
+    "purge 孔被封（如蒸氣塑形、液態栓塞材料）會影響功能；不能用氣體充盈"
+   ]
+  },
+  {
+   "h": "PTA 球囊（步驟依 Sterling IFU；Gateway、Ryurei 請依各自 IFU）",
+   "steps": [
+    "3 mL 顯影劑（約 50:50）注射器，接三通閥，注射器嘴朝下",
+    "抽吸 15–20 秒後放開柱塞，取下注射器排空桶內空氣",
+    "重接、再抽 15–20 秒直到不再出現氣泡；重複共 3 次（Sterling IFU）",
+    "導絲腔從尖端以食鹽水沖洗；接壓力裝置時再檢查一次"
+   ],
+   "pits": [
+    "以負壓排氣，不是正壓灌入",
+    "不可用空氣或氣體；氣泡殘留 → 換新球囊",
+    "壓力不可超過 RBP（Sterling RBP 14 atm；Gateway 標稱 6 atm）",
+    "實例：P098 的 Ryurei 在 10 atm 破裂，壓力須對照該球囊的 RBP"
+   ]
+  }
+ ],
+ "design": [
+  {
+   "g": "超順應 Super／Extra compliant",
+   "items": [
+    "Scepter XC",
+    "TransForm SC",
+    "Eclipse／Eclipse 2L（Balt 稱 hyper-compliant）"
+   ]
+  },
+  {
+   "g": "順應 Compliant（remodeling／血流控制）",
+   "items": [
+    "Scepter C",
+    "TransForm C",
+    "HyperGlide／HyperForm",
+    "Copernic／RC（標示待確認）"
+   ]
+  },
+  {
+   "g": "半順應 Semi-compliant（PTA）",
+   "items": [
+    "Gateway",
+    "Sterling Monorail",
+    "Ryurei（冠狀動脈球囊）"
+   ]
+  },
+  {
+   "g": "非順應 Non-compliant",
+   "items": [
+    "NC / coronary 球囊（品名未註明，待確認）"
+   ]
+  }
+ ]
+}

@@ -128,3 +128,30 @@ pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:14p
   .cs .strip{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
   .media-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
 }
+/* 器材分類 */
+.dv__seg{display:flex;gap:6px;margin:8px 0 12px;flex-wrap:wrap}
+.dv__seg button{border:1px solid #0b6e75;background:#fff;color:#0b6e75;border-radius:16px;padding:6px 14px;font-size:14px}
+.dv__seg button.on{background:#0b6e75;color:#fff}
+.dv__sec{margin-bottom:18px}
+.dv__sec h3{margin:10px 0 8px;font-size:16px}
+.dv__tblwrap{overflow-x:auto;background:#fff;border-radius:10px;padding:4px 8px;margin-bottom:10px}
+.dv__tbl{border-collapse:collapse;width:100%;font-size:14px}
+.dv__tbl td,.dv__tbl th{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid #e5ecea}
+.dv__tag{display:inline-block;border-radius:10px;padding:1px 9px;font-size:12px;font-weight:700}
+.dv__tag.dft{background:#d9efe5;color:#0b5d3b}.dv__tag.non{background:#e5e9f6;color:#2c3e87}
+.dv__grid{display:grid;grid-template-columns:1fr;gap:10px}
+.dv__card{background:#fff;border:1px solid #dde5e3;border-radius:10px;padding:10px 12px;min-width:0;scroll-margin-top:130px}
+.dv__card h4{margin:0 0 6px;font-size:15px}.dv__card h4 small{color:#5a6b70;font-weight:400}
+.dv__card dl{margin:0}.dv__card dl>div{display:grid;grid-template-columns:5.5em 1fr;gap:6px;padding:3px 0;border-top:1px dashed #e5ecea;font-size:13.5px;line-height:1.45}
+.dv__card dt{color:#5a6b70}.dv__card dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.dv__badge{margin-left:6px;background:#fff1d6;color:#8a5a00;border-radius:8px;padding:0 6px;font-size:11px;font-weight:700}
+.dv__row{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:13.5px}.dv__row>b{flex:none;color:#5a6b70;font-weight:600}
+.dv__chips{display:flex;flex-wrap:wrap;gap:4px}
+.dv__tbcchip{border-style:dashed}
+.dv__none{color:#8a979b;font-size:13px}
+.dv__tbc{background:#fff8e8;border-left:3px solid #e0a100;border-radius:6px;padding:4px 10px;margin:6px 0;font-size:13px}.dv__tbc ul{margin:2px 0 0;padding-left:18px}
+.dv__src{margin:6px 0 0;padding-left:18px;font-size:12.5px}.dv__src a{color:#0b6e75;overflow-wrap:anywhere}
+.dv__card ol,.dv__card ul{margin:4px 0 8px;padding-left:20px;font-size:13.5px;line-height:1.5}
+.dv__notes{background:#fff;border-radius:10px;padding:8px 14px}.dv__notes h5{margin:12px 0 4px;font-size:15px;color:#0b6e75}.dv__notes p{margin:3px 0;line-height:1.55;font-size:14px}.dv__notes .li{padding-left:14px;text-indent:-10px}.dv__notes .li:before{content:'• '}.dv__notes .li2{padding-left:30px}
+@media (min-width:768px){.dv__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dv__card dl>div{grid-template-columns:7em 1fr}}
+@media (min-width:1100px){.dv__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

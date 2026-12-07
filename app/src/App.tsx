@@ -6,6 +6,7 @@ import { MediaGrid } from './components/MediaGrid'
 import { MediaLightbox } from './components/MediaLightbox'
 import { PatientList, type PRow } from './components/PatientList'
 import { CaseView, short } from './components/CaseView'
+import { Devices } from './components/Devices'
 import './App.css'
 import './v2.css'
 
@@ -21,7 +22,7 @@ const DISEASES: { id: DiseaseId; label: string; rule?: string }[] = [
   { id: 'mma', label: 'MMA' },
   { id: 'other', label: 'Other' },
 ]
-type Tab = DiseaseId | 'search' | 'pearls' | 'media' | 'plist'
+type Tab = DiseaseId | 'search' | 'pearls' | 'media' | 'plist' | 'devices'
 
 function Md({ text }: { text: string }) {
   return (
@@ -51,7 +52,7 @@ export default function App() {
   const [lb, setLb] = useState<{ items: MediaItem[]; index: number } | null>(null)
 
   useEffect(() => {
-    loadCases2().then((c) => { setCases(c); const h = decodeURIComponent(location.hash.slice(1)); if (h.startsWith('case=')) { const x = c.find((y) => y.id === h.slice(5)); if (x) { setSel(x.id); setTab(x.disease) } } else if (h === 'media' || h === 'plist' || h === 'pearls') setTab(h) }); loadManifestMedia().then(setMedia); loadNotes().then(setNotes); loadPearls().then(setPearls); loadRules().then(setRules); fetch(import.meta.env.BASE_URL + 'angio_index/device_cards.json').then((r) => r.json()).then(setCombos)
+    loadCases2().then((c) => { setCases(c); const h = decodeURIComponent(location.hash.slice(1)); if (h.startsWith('case=')) { const x = c.find((y) => y.id === h.slice(5)); if (x) { setSel(x.id); setTab(x.disease) } } else if (h === 'media' || h === 'plist' || h === 'pearls') setTab(h); else if (h.startsWith('devices')) setTab('devices') }); loadManifestMedia().then(setMedia); loadNotes().then(setNotes); loadPearls().then(setPearls); loadRules().then(setRules); fetch(import.meta.env.BASE_URL + 'angio_index/device_cards.json').then((r) => r.json()).then(setCombos)
     const onDev = (e: Event) => { setQ('dev:' + (e as CustomEvent).detail); setTab('search'); setSel(null); window.scrollTo(0, 0) }
     window.addEventListener('angio-dev', onDev)
     fetch(`${import.meta.env.BASE_URL}angio_index/patient_list.json`).then((r) => r.json()).then((d) => setPlist(d.rows))
@@ -89,6 +90,7 @@ export default function App() {
         <nav className="dnav">
           {DISEASES.map((d) => <button key={d.id} className={tab === d.id ? 'on' : ''} onClick={() => switchTab(d.id)}>{d.label} <small>{byDis(d.id).length}{plist.length > 0 && `・清單${plist.filter((r) => r.disease === d.id).length}`}</small></button>)}
           <span className="sep" />
+          <button className={tab === 'devices' ? 'on' : ''} onClick={() => { switchTab('devices'); history.replaceState(null, '', '#devices') }}>器材分類</button>
           <button className={tab === 'pearls' ? 'on' : ''} onClick={() => switchTab('pearls')}>學習技巧</button>
           <button className={tab === 'media' ? 'on' : ''} onClick={() => switchTab('media')}>媒體 <small>{media.length}</small></button>
           <button className={tab === 'plist' ? 'on' : ''} onClick={() => switchTab('plist')}>病人清單 <small>{plist.length}</small></button>
@@ -150,6 +152,8 @@ export default function App() {
                 </section>)
             })}
           </div>
+        ) : tab === 'devices' ? (
+          <Devices go={go} />
         ) : tab === 'media' ? (
           <MediaGrid items={media} onOpen={(i) => setLb({ items: media, index: i })} />
         ) : (
