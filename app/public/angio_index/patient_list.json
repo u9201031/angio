@@ -1541,6 +1541,22 @@
 "source": "n73_a1",
 "disease": "other",
 "inferNote": "TAE（未對到病例）"
+},
+{
+"date": "2026-09-07",
+"mrn": "39066450",
+"code": "",
+"procedure": "",
+"note": "DSA 螢幕病歷號（無排程單）；影像：cavernous ICA 動脈瘤 coil 栓塞",
+"attending": "",
+"category": "其他",
+"image": "",
+"cases": [],
+"linkBy": "inferred",
+"linkCase": null,
+"source": "n8_a_img",
+"disease": "aneurysm",
+"inferNote": "由影像螢幕病歷號推得（無排程單）"
 }
 ]
 }
