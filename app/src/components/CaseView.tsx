@@ -67,6 +67,8 @@ export function CaseView({ c, media, notes, onMedia, prev, next, go, plist, rule
         </div>
       </div>
 
+      <div className="cs__cols">
+      <div className="cs__col">
       <section id={`${c.id}-s1`} className="cs__sec">
         <h3><span>1</span> 病歷整理</h3>
         <dl className="cs__dl">
@@ -108,7 +110,8 @@ export function CaseView({ c, media, notes, onMedia, prev, next, go, plist, rule
         ) : <p className="hint small">未記載器材。</p>}
         {devRows.length > 0 && c.devices.length > 0 && <details className="cv__fold"><summary>報告原始器材關鍵字</summary><div className="chips">{c.devices.map((d) => <span key={d} className="dchip">{short(d)}</span>)}</div></details>}
       </section>
-
+      </div>
+      <div className="cs__col">
       <section id={`${c.id}-s3`} className="cs__sec">
         <h3><span>3</span> 執行方法與重點</h3>
         {(c.approach.length > 0 || c.ap2) && <div className="chips">{(c.approach.length ? c.approach : [c.ap2!]).map((a) => <span key={a} className="dchip">{a}</span>)}</div>}
@@ -146,6 +149,8 @@ export function CaseView({ c, media, notes, onMedia, prev, next, go, plist, rule
         {plRows.length > 0 && <details className="cv__fold"><summary>病人清單紀錄（{plRows.length}）</summary><PlistTable rows={plRows} onOpenCase={go} /></details>}
         {c.links.length > 0 && <div className="chips">相關病例：{c.links.map((l) => <button key={l.id} className="dchip link" onClick={() => go(l.id)}>{l.id} {l.label}</button>)}</div>}
       </section>
+      </div>
+      </div>
 
       <div className="cv__nav">
         <button disabled={!prev} onClick={() => prev && go(prev.id)}>‹ 上一例{prev ? ` ${prev.date}` : ''}</button>

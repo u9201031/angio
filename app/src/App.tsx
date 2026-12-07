@@ -51,7 +51,7 @@ export default function App() {
   const [lb, setLb] = useState<{ items: MediaItem[]; index: number } | null>(null)
 
   useEffect(() => {
-    loadCases2().then((c) => { setCases(c); const h = decodeURIComponent(location.hash.slice(1)); if (h.startsWith('case=')) { const x = c.find((y) => y.id === h.slice(5)); if (x) { setSel(x.id); setTab(x.disease) } } }); loadManifestMedia().then(setMedia); loadNotes().then(setNotes); loadPearls().then(setPearls); loadRules().then(setRules); fetch(import.meta.env.BASE_URL + 'angio_index/device_cards.json').then((r) => r.json()).then(setCombos)
+    loadCases2().then((c) => { setCases(c); const h = decodeURIComponent(location.hash.slice(1)); if (h.startsWith('case=')) { const x = c.find((y) => y.id === h.slice(5)); if (x) { setSel(x.id); setTab(x.disease) } } else if (h === 'media' || h === 'plist' || h === 'pearls') setTab(h) }); loadManifestMedia().then(setMedia); loadNotes().then(setNotes); loadPearls().then(setPearls); loadRules().then(setRules); fetch(import.meta.env.BASE_URL + 'angio_index/device_cards.json').then((r) => r.json()).then(setCombos)
     const onDev = (e: Event) => { setQ('dev:' + (e as CustomEvent).detail); setTab('search'); setSel(null); window.scrollTo(0, 0) }
     window.addEventListener('angio-dev', onDev)
     fetch(`${import.meta.env.BASE_URL}angio_index/patient_list.json`).then((r) => r.json()).then((d) => setPlist(d.rows))
