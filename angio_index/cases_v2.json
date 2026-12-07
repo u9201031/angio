@@ -41,7 +41,7 @@
 {
 "key": "general/n2_N6_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 }
 ]
@@ -185,7 +185,20 @@
 "delta": -7
 }
 ],
-"images": []
+"images": [
+{
+"key": "general/n2_N8_02.mp4",
+"group": "near",
+"label": "推測-7天",
+"delta": -7
+},
+{
+"key": "general/n2_N8_09.mp4",
+"group": "near",
+"label": "推測-7天",
+"delta": -7
+}
+]
 },
 "links": [
 {
@@ -249,7 +262,20 @@
 "delta": -7
 }
 ],
-"images": []
+"images": [
+{
+"key": "general/n2_N8_02.mp4",
+"group": "near",
+"label": "推測-7天",
+"delta": -7
+},
+{
+"key": "general/n2_N8_09.mp4",
+"group": "near",
+"label": "推測-7天",
+"delta": -7
+}
+]
 },
 "links": [
 {
@@ -345,52 +371,34 @@
 ],
 "images": [
 {
-"key": "general/n2_N9_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N9_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N9_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+3天",
+"delta": 3
 },
 {
 "key": "general/n2_N9_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N10_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N11_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N13_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+3天",
+"delta": 3
 },
 {
 "key": "general/n2_N13_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+3天",
+"delta": 3
+},
+{
+"key": "general/n2_N8_02.mp4",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N8_09.mp4",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -465,105 +473,21 @@
 ],
 "images": [
 {
-"key": "general/n2_N19_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N7_01.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N7_02.jpg",
-"group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N7_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
-},
-{
-"key": "general/n2_N18_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 },
 {
 "key": "general/n2_N18_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -653,31 +577,19 @@
 {
 "key": "general/n2_N7_01.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N7_02.jpg",
-"group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N7_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
-},
-{
-"key": "general/n2_N18_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 },
 {
 "key": "general/n2_N18_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -757,37 +669,25 @@
 {
 "key": "general/n2_N17_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N17_02.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N17_03.jpg",
-"group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N17_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
-},
-{
-"key": "general/n2_N18_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
 },
 {
 "key": "general/n2_N18_02.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 }
 ]
@@ -856,80 +756,7 @@
 "delta": -7
 }
 ],
-"images": [
-{
-"key": "general/n2_N19_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-}
-]
+"images": []
 },
 "links": [
 {
@@ -1003,80 +830,7 @@
 "delta": -7
 }
 ],
-"images": [
-{
-"key": "general/n2_N19_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-}
-]
+"images": []
 },
 "links": [
 {
@@ -1172,80 +926,7 @@
 "delta": -7
 }
 ],
-"images": [
-{
-"key": "general/n2_N19_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_02.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_03.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_04.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_05.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_06.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_07.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_08.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_09.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_10.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_11.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N19_12.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-}
-]
+"images": []
 },
 "outcome": "",
 "links": [
@@ -1309,87 +990,57 @@
 "images": [
 {
 "key": "general/n2_N19_01.jpg",
-"group": "same",
-"label": "同日",
+"group": "MRN",
+"label": "病歷號推定",
 "delta": 0
 },
 {
 "key": "general/n2_N19_02.jpg",
-"group": "same",
-"label": "同日",
+"group": "MRN",
+"label": "病歷號推定",
 "delta": 0
 },
 {
 "key": "general/n2_N19_03.jpg",
-"group": "same",
-"label": "同日",
+"group": "MRN",
+"label": "病歷號推定",
 "delta": 0
 },
 {
-"key": "general/n2_N19_04.jpg",
-"group": "same",
-"label": "同日",
+"key": "general/n2_N19_06.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": 0
+},
+{
+"key": "general/n2_N19_08.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": 0
+},
+{
+"key": "general/n2_N19_09.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": 0
+},
+{
+"key": "general/n2_N19_10.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": 0
+},
+{
+"key": "general/n2_N19_12.jpg",
+"group": "MRN",
+"label": "病歷號推定",
 "delta": 0
 },
 {
 "key": "general/n2_N19_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
-},
-{
-"key": "general/n2_N19_06.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N19_07.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N19_08.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N19_09.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N19_10.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N19_11.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N19_12.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N16_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N16_02.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 }
 ]
 },
@@ -1476,86 +1127,8 @@
 {
 "key": "general/n2_N16_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
-},
-{
-"key": "general/n2_N16_02.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N19_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_02.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_03.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_04.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_05.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_06.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_07.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_08.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_09.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_10.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_11.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N19_12.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
 }
 ]
 },
@@ -1621,20 +1194,7 @@
 "delta": 7
 }
 ],
-"images": [
-{
-"key": "general/n2_N16_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N16_02.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-}
-]
+"images": []
 },
 "links": [
 {
@@ -1759,18 +1319,6 @@
 "group": "MRN",
 "label": "合併病例圖片",
 "delta": 0
-},
-{
-"key": "general/n2_N16_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N16_02.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
 }
 ]
 },
@@ -2056,6 +1604,18 @@
 "key": "c15/02_teach_dissection_imaging.jpg",
 "group": "MRN",
 "label": "合併病例圖片",
+"delta": 0
+},
+{
+"key": "general/n2_N19_04.jpg",
+"group": "MRN",
+"label": "病歷號相符",
+"delta": 0
+},
+{
+"key": "general/n2_N19_11.jpg",
+"group": "MRN",
+"label": "病歷號推定",
 "delta": 0
 }
 ]
@@ -2363,14 +1923,7 @@
 "delta": -7
 }
 ],
-"images": [
-{
-"key": "general/n2_N25_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-}
-]
+"images": []
 },
 "links": [
 {
@@ -2447,14 +2000,7 @@
 "delta": -7
 }
 ],
-"images": [
-{
-"key": "general/n2_N25_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-}
-]
+"images": []
 },
 "links": [
 {
@@ -2783,7 +2329,14 @@
 "merged": [],
 "supp": {
 "notes": [],
-"images": []
+"images": [
+{
+"key": "general/n2_N11_01.jpg",
+"group": "same",
+"label": "排程表",
+"delta": 0
+}
+]
 },
 "links": [],
 "plist": [],
@@ -2834,7 +2387,14 @@
 "merged": [],
 "supp": {
 "notes": [],
-"images": []
+"images": [
+{
+"key": "general/n2_N13_01.jpg",
+"group": "same",
+"label": "排程表",
+"delta": 0
+}
+]
 },
 "links": [
 {
@@ -2900,76 +2460,10 @@
 "notes": [],
 "images": [
 {
-"key": "general/n2_N19_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N19_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"key": "general/n2_N13_01.jpg",
+"group": "same",
+"label": "排程表",
+"delta": 0
 }
 ]
 },
@@ -3046,7 +2540,14 @@
 "delta": null
 }
 ],
-"images": []
+"images": [
+{
+"key": "general/n2_N13_01.jpg",
+"group": "same",
+"label": "排程表",
+"delta": 0
+}
+]
 },
 "links": [
 {
@@ -3117,7 +2618,14 @@
 "merged": [],
 "supp": {
 "notes": [],
-"images": []
+"images": [
+{
+"key": "general/n2_N17_03.jpg",
+"group": "MRN",
+"label": "病歷號相符",
+"delta": 0
+}
+]
 },
 "links": [
 {
@@ -3271,69 +2779,63 @@
 "images": [
 {
 "key": "general/n2_N31_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N32_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N32_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N32_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N32_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -3418,69 +2920,63 @@
 "images": [
 {
 "key": "general/n2_N31_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N31_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N32_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N32_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N32_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N32_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -3564,81 +3060,69 @@
 ],
 "images": [
 {
-"key": "general/n2_N36_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N36_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N31_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_06.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_07.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N32_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N32_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N32_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N32_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -3728,67 +3212,67 @@
 {
 "key": "general/n2_N31_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_06.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N31_07.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N32_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N32_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N32_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N32_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -3865,43 +3349,37 @@
 {
 "key": "general/n2_N33_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N33_06.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N33_07.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -3975,43 +3453,37 @@
 {
 "key": "general/n2_N33_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N33_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N33_06.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N33_07.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -4120,16 +3592,10 @@
 "delta": 0
 },
 {
-"key": "general/n2_N36_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N36_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"key": "general/72_patient_list_n20_a3.jpg",
+"group": "same",
+"label": "排程表",
+"delta": 0
 }
 ]
 },
@@ -4197,16 +3663,10 @@
 ],
 "images": [
 {
-"key": "general/n2_N36_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N36_02.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
+"key": "general/72_patient_list_n20_a3.jpg",
+"group": "same",
+"label": "排程表",
+"delta": 0
 }
 ]
 },
@@ -4289,43 +3749,19 @@
 {
 "key": "general/n2_N37_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
-},
-{
-"key": "general/n2_N36_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N36_02.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N38_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 },
 {
 "key": "general/n2_N38_02.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N38_03.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N38_04.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -4378,15 +3814,9 @@
 "notes": [],
 "images": [
 {
-"key": "general/n2_N39_01.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
 "key": "general/n2_N39_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 }
 ]
@@ -4451,15 +3881,15 @@
 "images": [
 {
 "key": "general/n2_N34_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+5天",
+"delta": 5
 },
 {
 "key": "general/n2_N34_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+5天",
+"delta": 5
 }
 ]
 },
@@ -4559,15 +3989,15 @@
 },
 {
 "key": "general/n2_N34_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+5天",
+"delta": 5
 },
 {
 "key": "general/n2_N34_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+5天",
+"delta": 5
 }
 ]
 },
@@ -4721,7 +4151,14 @@
 "delta": -6
 }
 ],
-"images": []
+"images": [
+{
+"key": "general/76_3d_vr.jpg",
+"group": "MRN",
+"label": "病歷號相符",
+"delta": 0
+}
+]
 },
 "links": [
 {
@@ -4791,7 +4228,14 @@
 "delta": 0
 }
 ],
-"images": []
+"images": [
+{
+"key": "general/66_dsa_screens_eca.jpg",
+"group": "same",
+"label": "排程表",
+"delta": 0
+}
+]
 },
 "links": [],
 "plist": [
@@ -5344,153 +4788,93 @@
 ],
 "images": [
 {
-"key": "general/n2_N46_01.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_02.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_03.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_04.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_05.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_06.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_07.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
 "key": "general/n2_N46_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_09.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_10.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N46_11.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_12.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_13.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_14.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_15.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_16.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_17.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_18.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_19.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_20.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_21.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_22.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_23.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_24.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_25.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -5568,153 +4952,93 @@
 ],
 "images": [
 {
-"key": "general/n2_N46_01.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_02.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_03.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_04.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_05.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_06.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_07.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
 "key": "general/n2_N46_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_09.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_10.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N46_11.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_12.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_13.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_14.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_15.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_16.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_17.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_18.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_19.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_20.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_21.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_22.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_23.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_24.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_25.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -5799,153 +5123,93 @@
 ],
 "images": [
 {
-"key": "general/n2_N46_01.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_02.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_03.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_04.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_05.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_06.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_07.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
 "key": "general/n2_N46_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_09.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_10.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N46_11.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_12.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_13.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_14.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_15.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_16.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_17.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_18.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_19.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_20.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_21.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_22.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_23.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N46_24.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N46_25.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -6032,184 +5296,118 @@
 ],
 "images": [
 {
-"key": "general/n2_N46_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N46_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_13.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_14.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_15.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_16.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_17.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_18.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_19.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_20.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_21.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_22.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_23.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_24.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_25.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N50_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -6289,184 +5487,118 @@
 ],
 "images": [
 {
-"key": "general/n2_N46_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N46_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_13.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_14.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_15.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_16.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_17.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_18.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_19.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_20.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_21.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_22.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_23.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N46_24.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_25.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N50_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N50_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -6556,49 +5688,43 @@
 {
 "key": "general/n2_N50_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N51_01.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N51_02.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N51_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -6690,49 +5816,43 @@
 {
 "key": "general/n2_N50_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N51_01.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N51_02.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N51_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -6823,49 +5943,43 @@
 {
 "key": "general/n2_N50_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N51_01.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N51_02.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N51_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -6951,49 +6065,49 @@
 {
 "key": "general/n2_N51_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N51_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N51_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N50_01.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N50_02.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N50_03.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N50_04.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N50_05.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 }
 ]
@@ -7141,25 +6255,19 @@
 {
 "key": "general/n2_N54_01.jpg",
 "group": "near",
-"label": "-5天",
+"label": "推測-5天",
 "delta": -5
 },
 {
 "key": "general/n2_N51_01.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N51_02.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N51_03.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 }
 ]
@@ -7233,25 +6341,19 @@
 {
 "key": "general/n2_N54_01.jpg",
 "group": "near",
-"label": "-5天",
+"label": "推測-5天",
 "delta": -5
 },
 {
 "key": "general/n2_N51_01.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N51_02.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N51_03.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 }
 ]
@@ -7357,26 +6459,26 @@
 {
 "key": "c09/01_mra_pacs.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
+"label": "病歷號相符",
+"delta": null
 },
 {
 "key": "c09/02_3d_cavernous_ica.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
+"label": "病歷號相符",
+"delta": null
 },
 {
 "key": "c09/03_dsa_screens.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
+"label": "病歷號相符",
+"delta": null
 },
 {
 "key": "c09/04_dsa_screens_room.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
+"label": "病歷號相符",
+"delta": null
 },
 {
 "key": "c09/05_dsa_lateral.jpg",
@@ -7423,8 +6525,8 @@
 {
 "key": "c09/12_3d_mpr.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
+"label": "病歷號相符",
+"delta": null
 },
 {
 "key": "c09/13_3d_vr_pacs.jpg",
@@ -7440,15 +6542,15 @@
 },
 {
 "key": "general/n2_N57_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "same",
+"label": "推測同日",
+"delta": 0
 },
 {
 "key": "general/n2_N57_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "same",
+"label": "推測同日",
+"delta": 0
 }
 ]
 },
@@ -7538,30 +6640,6 @@
 ],
 "images": [
 {
-"key": "c08/01_3d_ba_tip_aneurysm.jpg",
-"group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
-},
-{
-"key": "c08/02_3d_pacs.jpg",
-"group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
-},
-{
-"key": "c08/03_3d_pacs_lateral.jpg",
-"group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
-},
-{
-"key": "c08/04_3d_pacs_oblique.jpg",
-"group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
-},
-{
 "key": "c08/05_roadmap.jpg",
 "group": "MRN",
 "label": "合併病例圖片",
@@ -7575,18 +6653,6 @@
 },
 {
 "key": "c08/07_coiling_unsub.jpg",
-"group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
-},
-{
-"key": "c08/08_dsa_post_stent.jpg",
-"group": "MRN",
-"label": "合併病例圖片",
-"delta": 0
-},
-{
-"key": "c08/09_dsa_screens_post_coil.jpg",
 "group": "MRN",
 "label": "合併病例圖片",
 "delta": 0
@@ -7640,16 +6706,58 @@
 "delta": 0
 },
 {
-"key": "general/n2_N57_01.jpg",
+"key": "c08/01_3d_ba_tip_aneurysm.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": -4
+},
+{
+"key": "c08/02_3d_pacs.jpg",
 "group": "MRN",
 "label": "病歷號相符",
-"delta": null
+"delta": -4
+},
+{
+"key": "c08/03_3d_pacs_lateral.jpg",
+"group": "MRN",
+"label": "病歷號相符",
+"delta": -4
+},
+{
+"key": "c08/04_3d_pacs_oblique.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": -4
+},
+{
+"key": "c08/08_dsa_post_stent.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": -4
+},
+{
+"key": "c08/09_dsa_screens_post_coil.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": -4
+},
+{
+"key": "general/n2_N38_01.jpg",
+"group": "MRN",
+"label": "病歷號推定",
+"delta": -4
+},
+{
+"key": "general/n2_N57_01.jpg",
+"group": "same",
+"label": "推測同日",
+"delta": 0
 },
 {
 "key": "general/n2_N57_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "same",
+"label": "推測同日",
+"delta": 0
 }
 ]
 },
@@ -7924,57 +7032,51 @@
 "images": [
 {
 "key": "general/n2_N61_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N61_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -8062,106 +7164,52 @@
 ],
 "images": [
 {
-"key": "general/n2_N43_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N61_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N61_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N61_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -8259,57 +7307,57 @@
 ],
 "images": [
 {
+"key": "general/14_3d_icad.jpg",
+"group": "MRN",
+"label": "病歷號相符",
+"delta": 0
+},
+{
 "key": "general/n2_N61_01.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_04.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N61_05.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_06.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_07.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_08.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_09.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -8406,55 +7454,49 @@
 {
 "key": "general/n2_N61_01.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_04.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N61_05.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_06.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_07.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_08.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N61_09.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -8552,55 +7594,55 @@
 {
 "key": "general/n2_N61_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N61_06.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_07.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_09.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -8679,55 +7721,55 @@
 {
 "key": "general/n2_N61_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N61_06.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_07.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N61_09.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -8807,52 +7849,46 @@
 ],
 "images": [
 {
-"key": "general/n2_N43_01.jpg",
+"key": "general/18_dsa_lateral.jpg",
 "group": "MRN",
 "label": "病歷號相符",
-"delta": null
+"delta": -7
+},
+{
+"key": "general/n2_N43_01.jpg",
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "排程表+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N43_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -8931,51 +7967,33 @@
 "images": [
 {
 "key": "general/n2_N43_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N43_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -9066,49 +8084,31 @@
 {
 "key": "general/n2_N43_01.jpg",
 "group": "near",
-"label": "-2天",
+"label": "推測-2天",
 "delta": -2
 },
 {
 "key": "general/n2_N43_02.jpg",
 "group": "near",
-"label": "-2天",
-"delta": -2
-},
-{
-"key": "general/n2_N43_03.jpg",
-"group": "near",
-"label": "-2天",
-"delta": -2
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "near",
-"label": "-2天",
+"label": "推測-2天",
 "delta": -2
 },
 {
 "key": "general/n2_N43_05.jpg",
 "group": "near",
-"label": "-2天",
+"label": "推測-2天",
 "delta": -2
 },
 {
 "key": "general/n2_N43_06.jpg",
 "group": "near",
-"label": "-2天",
-"delta": -2
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "near",
-"label": "-2天",
+"label": "推測-2天",
 "delta": -2
 },
 {
 "key": "general/n2_N43_08.jpg",
 "group": "near",
-"label": "-2天",
+"label": "推測-2天",
 "delta": -2
 }
 ]
@@ -9170,139 +8170,121 @@
 {
 "key": "general/n2_N43_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_03.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N43_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_06.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_01.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_04.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_05.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_06.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_07.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_08.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_09.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_10.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N64_11.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_12.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_13.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_14.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_15.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -9386,139 +8368,121 @@
 {
 "key": "general/n2_N43_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_03.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N43_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_06.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_01.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_04.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_05.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_06.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_07.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_08.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_09.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_10.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N64_11.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_12.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_13.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_14.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_15.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -9612,139 +8576,121 @@
 {
 "key": "general/n2_N43_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_03.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N43_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_06.jpg",
 "group": "same",
-"label": "同日",
-"delta": 0
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_01.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_04.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_05.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_06.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_07.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_08.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_09.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_10.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N64_11.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_12.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_13.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_14.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N64_15.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -9834,146 +8780,122 @@
 {
 "key": "general/n2_N64_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_06.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_07.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_09.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_10.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_11.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N64_12.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_13.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_14.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_15.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_01.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_02.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N43_03.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_05.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_06.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_08.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
-},
-{
-"key": "general/n2_N65_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 }
 ]
 },
@@ -10053,146 +8975,122 @@
 {
 "key": "general/n2_N64_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_04.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_05.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_06.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_07.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_08.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_09.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_10.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_11.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N64_12.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_13.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_14.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N64_15.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N43_01.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_02.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N43_03.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N43_04.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_05.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_06.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N43_07.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N43_08.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
-},
-{
-"key": "general/n2_N65_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 }
 ]
 },
@@ -10273,100 +9171,142 @@
 ],
 "images": [
 {
-"key": "general/n2_N64_01.jpg",
+"key": "general/19_dsa_pacs.jpg",
 "group": "MRN",
 "label": "病歷號相符",
-"delta": null
+"delta": -3
+},
+{
+"key": "general/n2_N46_01.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_02.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_03.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_04.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_05.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_06.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_07.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_25.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N64_01.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_13.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_14.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_15.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N65_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -10450,100 +9390,136 @@
 ],
 "images": [
 {
+"key": "general/n2_N46_01.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_02.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_03.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_04.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_05.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_06.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_07.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_25.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
 "key": "general/n2_N64_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_13.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_14.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N64_15.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N65_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -10627,100 +9603,142 @@
 ],
 "images": [
 {
-"key": "general/n2_N64_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_13.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_14.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N64_15.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N65_01.jpg",
 "group": "MRN",
 "label": "病歷號相符",
-"delta": null
+"delta": 0
+},
+{
+"key": "general/n2_N46_01.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_02.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_03.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_04.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_05.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_06.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_07.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_25.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N64_01.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_02.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_03.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_04.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_05.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_06.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_07.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_08.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_09.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_10.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_12.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_13.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_14.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
+},
+{
+"key": "general/n2_N64_15.jpg",
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -10803,99 +9821,135 @@
 ],
 "images": [
 {
-"key": "general/n2_N65_01.jpg",
-"group": "same",
-"label": "同日",
-"delta": 0
+"key": "general/n2_N46_01.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_02.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_03.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_04.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_05.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_06.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_07.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
+},
+{
+"key": "general/n2_N46_25.jpg",
+"group": "near",
+"label": "推測-4天",
+"delta": -4
 },
 {
 "key": "general/n2_N64_01.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_02.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_03.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_04.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_05.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_06.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_07.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_08.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_09.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_10.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N64_11.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_12.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_13.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_14.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N64_15.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 }
 ]
@@ -10983,22 +10037,16 @@
 ],
 "images": [
 {
-"key": "general/n2_N66_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N66_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 },
 {
 "key": "general/n2_N66_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測-7天",
+"delta": -7
 }
 ]
 },
@@ -11081,49 +10129,37 @@
 {
 "key": "general/n2_N66_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N66_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N66_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
-},
-{
-"key": "general/n2_N68_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 },
 {
 "key": "general/n2_N68_02.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N68_03.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N68_04.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N68_05.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -11211,49 +10247,37 @@
 {
 "key": "general/n2_N66_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N66_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N66_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
-},
-{
-"key": "general/n2_N68_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 },
 {
 "key": "general/n2_N68_02.jpg",
 "group": "near",
-"label": "-7天",
-"delta": -7
-},
-{
-"key": "general/n2_N68_03.jpg",
-"group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N68_04.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N68_05.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -11351,51 +10375,33 @@
 ],
 "images": [
 {
-"key": "general/n2_N68_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
 "key": "general/n2_N68_02.jpg",
 "group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
-"key": "general/n2_N68_03.jpg",
-"group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N68_04.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N68_05.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
-},
-{
-"key": "general/n2_N69_01.jpg",
-"group": "near",
-"label": "-7天",
-"delta": -7
 },
 {
 "key": "general/n2_N69_02.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 },
 {
 "key": "general/n2_N69_03.jpg",
 "group": "near",
-"label": "-7天",
+"label": "推測-7天",
 "delta": -7
 }
 ]
@@ -11484,19 +10490,19 @@
 {
 "key": "general/n2_N69_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N69_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N69_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -11585,19 +10591,19 @@
 {
 "key": "general/n2_N69_01.jpg",
 "group": "same",
-"label": "同日",
+"label": "排程表",
 "delta": 0
 },
 {
 "key": "general/n2_N69_02.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 },
 {
 "key": "general/n2_N69_03.jpg",
 "group": "same",
-"label": "同日",
+"label": "推測同日",
 "delta": 0
 }
 ]
@@ -11686,22 +10692,16 @@
 ],
 "images": [
 {
-"key": "general/n2_N69_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N69_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N69_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -11809,22 +10809,16 @@
 ],
 "images": [
 {
-"key": "general/n2_N69_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N69_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N69_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -11933,21 +10927,15 @@
 ],
 "images": [
 {
-"key": "general/n2_N69_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
 "key": "general/n2_N69_02.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N69_03.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 }
 ]
@@ -12059,22 +11047,16 @@
 ],
 "images": [
 {
-"key": "general/n2_N69_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N69_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N69_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -12162,22 +11144,16 @@
 ],
 "images": [
 {
-"key": "general/n2_N69_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N69_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N69_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -12260,21 +11236,15 @@
 ],
 "images": [
 {
-"key": "general/n2_N69_01.jpg",
-"group": "near",
-"label": "+7天",
-"delta": 7
-},
-{
 "key": "general/n2_N69_02.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 },
 {
 "key": "general/n2_N69_03.jpg",
 "group": "near",
-"label": "+7天",
+"label": "推測+7天",
 "delta": 7
 }
 ]
@@ -12376,22 +11346,16 @@
 ],
 "images": [
 {
-"key": "general/n2_N69_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
 "key": "general/n2_N69_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 },
 {
 "key": "general/n2_N69_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
+"group": "near",
+"label": "推測+7天",
+"delta": 7
 }
 ]
 },
@@ -12497,7 +11461,7 @@
 {
 "key": "c01/01_report_carotid_angiography.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
+"label": "病歷號相符",
 "delta": 0
 }
 ]
@@ -12578,7 +11542,7 @@
 {
 "key": "c02/01_his_report.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
+"label": "病歷號相符",
 "delta": 0
 }
 ]
@@ -12653,188 +11617,8 @@
 {
 "key": "c03/01_his_report.jpg",
 "group": "MRN",
-"label": "合併病例圖片",
+"label": "病歷號相符",
 "delta": 0
-},
-{
-"key": "general/n2_N46_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_06.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_07.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_08.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_09.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_10.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_11.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_12.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_13.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_14.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_15.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_16.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_17.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_18.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_19.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_20.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_21.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_22.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_23.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_24.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N46_25.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N50_01.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N50_02.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N50_03.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N50_04.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
-},
-{
-"key": "general/n2_N50_05.jpg",
-"group": "MRN",
-"label": "病歷號相符",
-"delta": null
 }
 ]
 },

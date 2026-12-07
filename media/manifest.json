@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "Images de-identified: patient names (Chinese/English) black-boxed; chart numbers not masked per owner. Images showing a different patient than the case were moved to 'general'. Verified by OCR (eng+chi_tra) against mapping/schedule names plus visual review.",
+ "note": "Images de-identified: patient names (Chinese/English) black-boxed; chart numbers not masked per owner. Images showing a different patient than the case were moved to 'general'. Verified by OCR (eng+chi_tra) against mapping/schedule names plus visual review. Re-linked 2026-12-07 by on-image chart number (mrnConf high/medium), roster date, or date guess (mrnConf none).",
  "cases": {
   "c01": {
    "folder": "c01",
@@ -415,16 +415,8 @@
     "n2_N73_04.jpg",
     "n2_N73_05.jpg",
     "n2_N73_06.jpg",
-    "n2_N8_01.jpg",
     "n2_N8_02.mp4",
-    "n2_N8_03.jpg",
-    "n2_N8_04.jpg",
-    "n2_N8_05.jpg",
-    "n2_N8_06.jpg",
-    "n2_N8_07.jpg",
-    "n2_N8_08.jpg",
-    "n2_N8_09.mp4",
-    "n2_N8_10.jpg"
+    "n2_N8_09.mp4"
    ]
   }
  },
@@ -590,219 +582,85 @@
   "general/n2_N73_04.jpg": "#angio 2026/11/23（2026-11-23）",
   "general/n2_N73_05.jpg": "#angio 2026/11/23（2026-11-23）",
   "general/n2_N73_06.jpg": "#angio 2026/11/23（2026-11-23）",
-  "general/n2_N8_01.jpg": "#angio 2026/09/07（2026-09-07）",
   "general/n2_N8_02.mp4": "#angio 2026/09/07（2026-09-07）",
-  "general/n2_N8_03.jpg": "#angio 2026/09/07（2026-09-07）",
-  "general/n2_N8_04.jpg": "#angio 2026/09/07（2026-09-07）",
-  "general/n2_N8_05.jpg": "#angio 2026/09/07（2026-09-07）",
-  "general/n2_N8_06.jpg": "#angio 2026/09/07（2026-09-07）",
-  "general/n2_N8_07.jpg": "#angio 2026/09/07（2026-09-07）",
-  "general/n2_N8_08.jpg": "#angio 2026/09/07（2026-09-07）",
   "general/n2_N8_09.mp4": "#angio 2026/09/07（2026-09-07）",
-  "general/n2_N8_10.jpg": "#angio 2026/09/07（2026-09-07）"
+  "general/35_ct_pacs_brain.jpg": "#angio 2026/09/07（2026-09-07）",
+  "general/08_dsa_screens.jpg": "#angio 2026/09/07（2026-09-07）",
+  "general/06_3d_aneurysm.jpg": "#angio 2026/09/07（2026-09-07）",
+  "general/33_device_wire_saline_bowl.jpg": "#angio 2026/09/07（2026-09-07）",
+  "general/32_dsa_room_3d.jpg": "#angio 2026/09/07（2026-09-07）",
+  "general/31_dsa_4up_ref.jpg": "#angio 2026/09/07（2026-09-07）",
+  "general/34_dsa_4up.jpg": "#angio 2026/09/07（2026-09-07）",
+  "general/07_dsa_coiling.jpg": "#angio 2026/09/07（2026-09-07）"
  },
  "related": {
   "general/n2_N9_01.jpg": {
-   "date": "2026-09-03",
-   "near": [
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
-    }
+   "date": "2026-03-09",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "00853454"
    ]
   },
   "general/n2_N9_02.jpg": {
-   "date": "2026-09-03",
-   "near": [
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
-    }
-   ]
+   "date": "2026-01-08",
+   "near": [],
+   "mrn": "22335639",
+   "mrnConf": "high"
   },
   "general/n2_N9_03.jpg": {
    "date": "2026-09-03",
    "near": [
     {
      "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
+     "delta": 3,
+     "case": "P072",
      "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N9_04.jpg": {
    "date": "2026-09-03",
    "near": [
     {
      "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
+     "delta": 3,
+     "case": "P072",
      "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N10_01.jpg": {
-   "date": "2026-09-03",
-   "near": [
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
-    }
+   "date": "2026-03-02",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "8392706"
    ]
   },
   "general/n2_N11_01.jpg": {
-   "date": "2026-09-03",
-   "near": [
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
-    }
+   "date": "2026-02-02",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "3312430"
    ]
   },
   "general/n2_N13_01.jpg": {
-   "date": "2026-09-03",
-   "near": [
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
-    }
+   "date": "2026-01-26",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "1293526",
+    "20927800"
    ]
   },
   "general/n2_N13_02.jpg": {
@@ -810,485 +668,181 @@
    "near": [
     {
      "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -3,
+     "delta": 3,
+     "case": "P072",
      "mrn": "2086244",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 4,
-     "mrn": "11006572",
-     "label": "TAE"
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N16_01.jpg": {
    "date": "2026-07-06",
-   "near": [
-    {
-     "d": "2026-06-29",
-     "delta": -7,
-     "case": "c16",
-     "mrn": "",
-     "label": "Basilar artery stenosis"
-    }
-   ]
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": []
   },
   "general/n2_N16_02.jpg": {
-   "date": "2026-07-06",
-   "near": [
-    {
-     "d": "2026-06-29",
-     "delta": -7,
-     "case": "c16",
-     "mrn": "",
-     "label": "Basilar artery stenosis"
-    }
-   ]
+   "date": "2026-05-08",
+   "near": [],
+   "mrn": "2066775",
+   "mrnConf": "high"
   },
   "general/n2_N19_01.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_02.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_03.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_04.jpg": {
-   "date": "2026-07-13",
+   "date": "2026-06-01",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-06-01",
+     "delta": 0,
+     "case": "P010",
+     "mrn": "22649487",
+     "label": "病歷號相符"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "high"
   },
   "general/n2_N19_05.jpg": {
    "date": "2026-07-13",
-   "near": [
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22649487"
    ]
   },
   "general/n2_N19_06.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_07.jpg": {
    "date": "2026-07-13",
-   "near": [
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
-    }
-   ]
+   "near": [],
+   "mrn": "22831160/22586366/22832691",
+   "mrnConf": "high"
   },
   "general/n2_N19_08.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_09.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_10.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_11.jpg": {
-   "date": "2026-07-13",
+   "date": "2026-06-01",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-06-01",
+     "delta": 0,
+     "case": "P010",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "general/n2_N19_12.jpg": {
    "date": "2026-07-13",
    "near": [
     {
-     "d": "2026-07-20",
-     "delta": 7,
-     "case": "c17",
-     "mrn": "",
-     "label": "（未記載，推測為眼部腫瘤）"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "20927800",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22599765",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22654369",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-07-20",
-     "delta": 7,
-     "mrn": "22567595",
-     "label": "TAE"
+     "d": "2026-07-13",
+     "delta": 0,
+     "case": "P011",
+     "mrn": "22649487",
+     "label": "病歷號推定"
     }
-   ]
+   ],
+   "mrn": "22649487",
+   "mrnConf": "medium"
   },
   "c14/n2_N23_01.jpg": {
    "date": "2026-05-25",
@@ -1296,66 +850,13 @@
     {
      "d": "2026-05-25",
      "delta": 0,
-     "case": "c14",
-     "mrn": "",
-     "label": "（未記載，推測為 CSDH）"
-    },
-    {
-     "d": "2026-05-25",
-     "delta": 0,
-     "mrn": "8512473",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-05-25",
-     "delta": 0,
-     "mrn": "92695330",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-05-25",
-     "delta": 0,
-     "mrn": "22176052",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-05-25",
-     "delta": 0,
+     "case": "C14",
      "mrn": "22830057",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-06-01",
-     "delta": 7,
-     "case": "c15",
-     "mrn": "",
-     "label": "Dural AVF Cognard IIa（無 CVR）；另提到 BA 慢性 d"
-    },
-    {
-     "d": "2026-06-01",
-     "delta": 7,
-     "mrn": "20756384",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-06-01",
-     "delta": 7,
-     "mrn": "3900946",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-06-01",
-     "delta": 7,
-     "mrn": "22649487",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-06-01",
-     "delta": 7,
-     "mrn": "92695330",
-     "label": "TAE"
+     "label": "病人清單 TAE"
     }
-   ]
+   ],
+   "mrn": "22830057",
+   "mrnConf": "high"
   },
   "general/n2_N25_01.jpg": {
    "date": "2026-04-13",
@@ -1363,252 +864,298 @@
     {
      "d": "2026-04-13",
      "delta": 0,
-     "mrn": "20796783",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-04-13",
-     "delta": 0,
-     "mrn": "1247898",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-04-13",
-     "delta": 0,
-     "mrn": "21551149",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-04-13",
-     "delta": 0,
+     "case": null,
      "mrn": "78260",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-04-13",
-     "delta": 0,
-     "mrn": "02006899",
-     "label": "DSA"
+     "label": "病人清單 TAE"
     }
-   ]
+   ],
+   "mrn": "78260",
+   "mrnConf": "medium"
   },
   "c13/n2_N27_01.jpg": {
    "date": "2026-02-24",
-   "near": [
-    {
-     "d": "2026-02-24",
-     "delta": 0,
-     "case": "c13",
-     "mrn": "92378329",
-     "label": "Pcom aneurysm"
-    }
-   ]
+   "near": [],
+   "mrnConf": "none"
   },
   "general/n2_N31_01.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N31_02.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N31_03.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N31_04.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N31_05.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N31_06.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N31_07.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N32_01.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N32_02.jpg": {
    "date": "2025-12-08",
-   "near": [
-    {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "1899409",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "21352039",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "2864422"
    ]
   },
   "general/n2_N32_03.jpg": {
@@ -1616,1780 +1163,1685 @@
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N32_04.jpg": {
    "date": "2025-12-08",
    "near": [
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P039",
      "mrn": "1899409",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-12-15",
-     "delta": 7,
+     "delta": -7,
+     "case": "P042",
      "mrn": "21352039",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
-     "d": "2025-12-15",
-     "delta": 7,
-     "mrn": "3786858",
-     "label": "TAE"
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-12-08",
+     "delta": 0,
+     "case": "P089",
+     "mrn": "4507004",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N34_01.jpg": {
    "date": "2025-09-06",
    "near": [
     {
      "d": "2025-09-01",
-     "delta": -5,
-     "case": "c11",
-     "mrn": "",
-     "label": "R ophthalmic 段大型 aneurysm；L A1 aneurysm"
-    },
-    {
-     "d": "2025-09-01",
-     "delta": -5,
-     "mrn": "8392706",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-09-01",
-     "delta": -5,
+     "delta": 5,
+     "case": "P045",
      "mrn": "1037890",
-     "label": "PTA/stent"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-09-01",
+     "delta": 5,
+     "case": "P046",
+     "mrn": "8392706",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N34_02.jpg": {
    "date": "2025-09-06",
    "near": [
     {
      "d": "2025-09-01",
-     "delta": -5,
-     "case": "c11",
-     "mrn": "",
-     "label": "R ophthalmic 段大型 aneurysm；L A1 aneurysm"
-    },
-    {
-     "d": "2025-09-01",
-     "delta": -5,
-     "mrn": "8392706",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-09-01",
-     "delta": -5,
+     "delta": 5,
+     "case": "P045",
      "mrn": "1037890",
-     "label": "PTA/stent"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-09-01",
+     "delta": 5,
+     "case": "P046",
+     "mrn": "8392706",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N36_01.jpg": {
    "date": "2025-11-03",
-   "near": [
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "case": "c12",
-     "mrn": "",
-     "label": "R cavernous ICA aneurysm"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "10180381",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "9601276",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "99165035",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "2864422",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "39075893",
-     "label": ""
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "20542681",
-     "label": ""
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "20006629",
-     "label": ""
-    }
-   ]
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": []
   },
   "general/n2_N36_02.jpg": {
    "date": "2025-11-03",
-   "near": [
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "case": "c12",
-     "mrn": "",
-     "label": "R cavernous ICA aneurysm"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "10180381",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "9601276",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "99165035",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "2864422",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "39075893",
-     "label": ""
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "20542681",
-     "label": ""
-    },
-    {
-     "d": "2025-11-10",
-     "delta": 7,
-     "mrn": "20006629",
-     "label": ""
-    }
-   ]
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": []
   },
   "general/n2_N43_01.jpg": {
    "date": "2025-02-24",
    "near": [
     {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
      "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
+     "delta": -7,
+     "case": "P002",
      "mrn": "39242485",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-03",
+     "delta": -7,
+     "case": "P059",
+     "mrn": "1602132",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-26",
+     "delta": -2,
+     "case": "C06",
+     "mrn": "",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
      "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 7,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N43_02.jpg": {
    "date": "2025-02-24",
    "near": [
     {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
      "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
+     "delta": -7,
+     "case": "P002",
      "mrn": "39242485",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-03",
+     "delta": -7,
+     "case": "P059",
+     "mrn": "1602132",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-26",
+     "delta": -2,
+     "case": "C06",
+     "mrn": "",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
      "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 7,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N43_03.jpg": {
    "date": "2025-02-24",
-   "near": [
-    {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "39242485",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22548363",
+    "22563839",
+    "39242485"
    ]
   },
   "general/n2_N43_04.jpg": {
-   "date": "2025-02-24",
-   "near": [
-    {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "39242485",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
-    }
-   ]
+   "date": "2025-02-20",
+   "near": [],
+   "mrn": "92681517",
+   "mrnConf": "high"
   },
   "general/n2_N43_05.jpg": {
    "date": "2025-02-24",
    "near": [
     {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
      "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
+     "delta": -7,
+     "case": "P002",
      "mrn": "39242485",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-03",
+     "delta": -7,
+     "case": "P059",
+     "mrn": "1602132",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-26",
+     "delta": -2,
+     "case": "C06",
+     "mrn": "",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
      "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 7,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N43_06.jpg": {
    "date": "2025-02-24",
    "near": [
     {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
      "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
+     "delta": -7,
+     "case": "P002",
      "mrn": "39242485",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-03",
+     "delta": -7,
+     "case": "P059",
+     "mrn": "1602132",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-26",
+     "delta": -2,
+     "case": "C06",
+     "mrn": "",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
      "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 7,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N43_07.jpg": {
-   "date": "2025-02-24",
-   "near": [
-    {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "39242485",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
-    }
-   ]
+   "date": "2025-02-20",
+   "near": [],
+   "mrn": "92681517",
+   "mrnConf": "high"
   },
   "general/n2_N43_08.jpg": {
    "date": "2025-02-24",
    "near": [
     {
-     "d": "2025-02-26",
-     "delta": 2,
-     "case": "c06",
-     "mrn": "",
-     "label": "Left ICA occlusion，NIHSS 21"
-    },
-    {
      "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "3626656",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
-     "mrn": "1602132",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-03",
-     "delta": 7,
+     "delta": -7,
+     "case": "P002",
      "mrn": "39242485",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-03",
+     "delta": -7,
+     "case": "P059",
+     "mrn": "1602132",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-26",
+     "delta": -2,
+     "case": "C06",
+     "mrn": "",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": 0,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
      "delta": 7,
-     "mrn": "2222071",
-     "label": "PTA/stent"
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 7,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_01.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_02.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_03.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_04.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_05.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_06.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_07.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_08.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_09.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_10.jpg": {
    "date": "2025-06-02",
-   "near": [
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
-    }
-   ]
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": []
   },
   "general/n2_N46_11.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_12.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_13.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_14.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_15.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_16.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_17.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_18.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_19.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_20.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_21.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_22.jpg": {
-   "date": "2025-06-02",
-   "near": [
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
-    }
-   ]
+   "date": "2025-05-19",
+   "near": [],
+   "mrn": "21157716",
+   "mrnConf": "high"
   },
   "general/n2_N46_23.jpg": {
-   "date": "2025-06-02",
-   "near": [
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
-    }
-   ]
+   "date": "2025-05-19",
+   "near": [],
+   "mrn": "21157716",
+   "mrnConf": "high"
   },
   "general/n2_N46_24.jpg": {
    "date": "2025-06-02",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P016",
+     "mrn": "20816243",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P073",
+     "mrn": "20182832",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-06-02",
+     "delta": 0,
+     "case": "P075",
+     "mrn": "20165385",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
+     "delta": 7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N46_25.jpg": {
-   "date": "2025-06-02",
+   "date": "2025-02-06",
    "near": [
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20314311",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "20471430",
-     "label": "DSA"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "21565760",
-     "label": "TAE"
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P077",
+     "mrn": "22725015",
+     "label": "日期推測"
     },
     {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": -7,
-     "mrn": "3645719",
-     "label": ""
+     "d": "2025-02-10",
+     "delta": -4,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N50_01.jpg": {
    "date": "2025-05-19",
    "near": [
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P030",
+     "mrn": "10449779",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P031",
+     "mrn": "21610441",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P056",
+     "mrn": "1663514",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-12",
+     "delta": 7,
+     "case": "P082",
+     "mrn": "",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N50_02.jpg": {
    "date": "2025-05-19",
    "near": [
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P030",
+     "mrn": "10449779",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P031",
+     "mrn": "21610441",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P056",
+     "mrn": "1663514",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-12",
+     "delta": 7,
+     "case": "P082",
+     "mrn": "",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N50_03.jpg": {
    "date": "2025-05-19",
    "near": [
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P030",
+     "mrn": "10449779",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P031",
+     "mrn": "21610441",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P056",
+     "mrn": "1663514",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-12",
+     "delta": 7,
+     "case": "P082",
+     "mrn": "",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N50_04.jpg": {
    "date": "2025-05-19",
    "near": [
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P030",
+     "mrn": "10449779",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P031",
+     "mrn": "21610441",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P056",
+     "mrn": "1663514",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-12",
+     "delta": 7,
+     "case": "P082",
+     "mrn": "",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N50_05.jpg": {
    "date": "2025-05-19",
    "near": [
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20314311",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "20471430",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P032",
      "mrn": "21565760",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-26",
-     "delta": 7,
-     "mrn": "3773185",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-26",
-     "delta": 7,
+     "delta": -7,
+     "case": "P055",
      "mrn": "3645719",
-     "label": ""
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P030",
+     "mrn": "10449779",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P031",
+     "mrn": "21610441",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": 0,
+     "case": "P056",
+     "mrn": "1663514",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-12",
+     "delta": 7,
+     "case": "P082",
+     "mrn": "",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N51_01.jpg": {
    "date": "2025-05-12",
    "near": [
     {
-     "d": "2025-05-05",
+     "d": "2025-05-19",
      "delta": -7,
-     "case": "c10",
+     "case": "P030",
+     "mrn": "10449779",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": -7,
+     "case": "P031",
+     "mrn": "21610441",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": -7,
+     "case": "P056",
+     "mrn": "1663514",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-12",
+     "delta": 0,
+     "case": "P082",
      "mrn": "",
-     "label": "Cervical ICA pseudo-occlusion；tandem les"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "3466029",
-     "label": "DSA"
+     "delta": 7,
+     "case": "C10",
+     "mrn": "",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "99147239",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "9801146",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "10672248",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "1991745",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "22439486",
-     "label": ""
+     "delta": 7,
+     "case": "P083",
+     "mrn": "22430486",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N51_02.jpg": {
    "date": "2025-05-12",
-   "near": [
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "case": "c10",
-     "mrn": "",
-     "label": "Cervical ICA pseudo-occlusion；tandem les"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "3466029",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "99147239",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "9801146",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "10672248",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "1991745",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "22439486",
-     "label": ""
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22247027"
    ]
   },
   "general/n2_N51_03.jpg": {
    "date": "2025-05-12",
    "near": [
     {
-     "d": "2025-05-05",
+     "d": "2025-05-19",
      "delta": -7,
-     "case": "c10",
+     "case": "P030",
+     "mrn": "10449779",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": -7,
+     "case": "P031",
+     "mrn": "21610441",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-19",
+     "delta": -7,
+     "case": "P056",
+     "mrn": "1663514",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-05-12",
+     "delta": 0,
+     "case": "P082",
      "mrn": "",
-     "label": "Cervical ICA pseudo-occlusion；tandem les"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "3466029",
-     "label": "DSA"
+     "delta": 7,
+     "case": "C10",
+     "mrn": "",
+     "label": "日期推測"
     },
     {
      "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "99147239",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "9801146",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "10672248",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "1991745",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": -7,
-     "mrn": "22439486",
-     "label": ""
+     "delta": 7,
+     "case": "P083",
+     "mrn": "22430486",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N54_01.jpg": {
    "date": "2025-04-30",
    "near": [
     {
      "d": "2025-05-05",
-     "delta": 5,
-     "case": "c10",
+     "delta": -5,
+     "case": "C10",
      "mrn": "",
-     "label": "Cervical ICA pseudo-occlusion；tandem les"
+     "label": "日期推測"
     },
     {
      "d": "2025-05-05",
-     "delta": 5,
-     "mrn": "3466029",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": 5,
-     "mrn": "99147239",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": 5,
-     "mrn": "9801146",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": 5,
-     "mrn": "10672248",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": 5,
-     "mrn": "1991745",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-05-05",
-     "delta": 5,
-     "mrn": "22439486",
-     "label": ""
+     "delta": -5,
+     "case": "P083",
+     "mrn": "22430486",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N57_01.jpg": {
    "date": "2025-04-21",
@@ -3397,18 +2849,19 @@
     {
      "d": "2025-04-21",
      "delta": 0,
-     "case": "c08",
-     "mrn": "1458408",
-     "label": "Basilar tip giant aneurysm + 雙側 MCA bifu"
+     "case": "P063",
+     "mrn": "22380567",
+     "label": "日期推測"
     },
     {
      "d": "2025-04-21",
      "delta": 0,
-     "case": "c09",
-     "mrn": "22380567",
-     "label": "R cavernous ICA aneurysm（未破裂），朝內側，neck 3"
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N57_02.jpg": {
    "date": "2025-04-21",
@@ -3416,162 +2869,219 @@
     {
      "d": "2025-04-21",
      "delta": 0,
-     "case": "c08",
-     "mrn": "1458408",
-     "label": "Basilar tip giant aneurysm + 雙側 MCA bifu"
+     "case": "P063",
+     "mrn": "22380567",
+     "label": "日期推測"
     },
     {
      "d": "2025-04-21",
      "delta": 0,
-     "case": "c09",
-     "mrn": "22380567",
-     "label": "R cavernous ICA aneurysm（未破裂），朝內側，neck 3"
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_01.jpg": {
    "date": "2025-03-17",
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_02.jpg": {
    "date": "2025-03-17",
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_03.jpg": {
    "date": "2025-03-17",
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_04.jpg": {
    "date": "2025-03-17",
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_05.jpg": {
    "date": "2025-03-17",
-   "near": [
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "8996024",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22565464",
-     "label": "TAE"
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "1668320"
    ]
   },
   "general/n2_N61_06.jpg": {
@@ -3579,551 +3089,1167 @@
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_07.jpg": {
    "date": "2025-03-17",
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_08.jpg": {
    "date": "2025-03-17",
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N61_09.jpg": {
    "date": "2025-03-17",
    "near": [
     {
      "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P049",
      "mrn": "8996024",
-     "label": "DSA"
+     "label": "日期推測"
     },
     {
      "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "2237449",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
-     "mrn": "22247027",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-03-24",
-     "delta": 7,
+     "delta": -7,
+     "case": "P050",
      "mrn": "22565464",
-     "label": "TAE"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-24",
+     "delta": -7,
+     "case": "P067",
+     "mrn": "22727330",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P004",
+     "mrn": "3154588",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-03-17",
+     "delta": 0,
+     "case": "P094",
+     "mrn": "1668320",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_01.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_02.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_03.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_04.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_05.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_06.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_07.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_08.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_09.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_10.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_11.jpg": {
    "date": "2025-02-17",
-   "near": [
-    {
-     "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "22072961",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "22725015",
-     "label": "CTA"
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "20495026"
    ]
   },
   "general/n2_N64_12.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_13.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_14.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N64_15.jpg": {
    "date": "2025-02-17",
    "near": [
     {
-     "d": "2025-02-10",
+     "d": "2025-02-24",
      "delta": -7,
-     "mrn": "20767396",
-     "label": "DSA"
+     "case": "P028",
+     "mrn": "22721846",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P029",
+     "mrn": "22548363",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-24",
+     "delta": -7,
+     "case": "P062",
+     "mrn": "22563839",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P006",
+     "mrn": "20495026",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-17",
+     "delta": 0,
+     "case": "P090",
+     "mrn": "21050442",
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P005",
      "mrn": "22072961",
-     "label": "TAE"
+     "label": "日期推測"
     },
     {
      "d": "2025-02-10",
-     "delta": -7,
+     "delta": 7,
+     "case": "P064",
+     "mrn": "39240964",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-02-10",
+     "delta": 7,
+     "case": "P080",
+     "mrn": "22564006",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N65_01.jpg": {
    "date": "2025-02-10",
@@ -4131,68 +4257,21 @@
     {
      "d": "2025-02-10",
      "delta": 0,
-     "mrn": "20767396",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": 0,
-     "mrn": "39240964",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": 0,
-     "mrn": "22072961",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-02-10",
-     "delta": 0,
+     "case": "P077",
      "mrn": "22725015",
-     "label": "CTA"
-    },
-    {
-     "d": "2025-02-03",
-     "delta": -7,
-     "mrn": "22724568",
-     "label": ""
+     "label": "病歷號相符"
     }
-   ]
+   ],
+   "mrn": "22725015",
+   "mrnConf": "high"
   },
   "general/n2_N66_01.jpg": {
    "date": "2025-01-06",
-   "near": [
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "22561645",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "973585",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "3885675",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "1545489",
-     "label": "PTA/stent"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "22721433",
-     "label": "其他血管攝影"
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22352918"
    ]
   },
   "general/n2_N66_02.jpg": {
@@ -4200,590 +4279,1483 @@
    "near": [
     {
      "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "22561645",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "973585",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "3885675",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
+     "delta": -7,
+     "case": "P093",
      "mrn": "1545489",
-     "label": "PTA/stent"
+     "label": "日期推測"
     },
     {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "22721433",
-     "label": "其他血管攝影"
+     "d": "2025-01-06",
+     "delta": 0,
+     "case": "P008",
+     "mrn": "4547192",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-01-06",
+     "delta": 0,
+     "case": "P086",
+     "mrn": "22352918",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N66_03.jpg": {
    "date": "2025-01-06",
    "near": [
     {
      "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "22561645",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "973585",
-     "label": "DSA"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "3885675",
-     "label": "TAE"
-    },
-    {
-     "d": "2025-01-13",
-     "delta": 7,
+     "delta": -7,
+     "case": "P093",
      "mrn": "1545489",
-     "label": "PTA/stent"
+     "label": "日期推測"
     },
     {
-     "d": "2025-01-13",
-     "delta": 7,
-     "mrn": "22721433",
-     "label": "其他血管攝影"
+     "d": "2025-01-06",
+     "delta": 0,
+     "case": "P008",
+     "mrn": "4547192",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-01-06",
+     "delta": 0,
+     "case": "P086",
+     "mrn": "22352918",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N69_01.jpg": {
    "date": "2024-12-16",
-   "near": [
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "case": "c04",
-     "mrn": "2235482",
-     "label": "Distal BA→SCA occlusion"
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "case": "c05",
-     "mrn": "22721377",
-     "label": "Left M1 occlusion"
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "mrn": "3083690",
-     "label": ""
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "mrn": "10614067",
-     "label": ""
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "mrn": "1852714",
-     "label": ""
-    }
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "21755294",
+    "22627405"
    ]
   },
   "general/n2_N69_02.jpg": {
    "date": "2024-12-16",
    "near": [
     {
-     "d": "2024-12-09",
+     "d": "2024-12-23",
      "delta": -7,
-     "case": "c04",
-     "mrn": "2235482",
-     "label": "Distal BA→SCA occlusion"
+     "case": "P078",
+     "mrn": "",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-16",
+     "delta": 0,
+     "case": "P099",
+     "mrn": "22627405",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-16",
+     "delta": 0,
+     "case": "P100",
+     "mrn": "21755294",
+     "label": "日期推測"
     },
     {
      "d": "2024-12-09",
-     "delta": -7,
-     "case": "c05",
-     "mrn": "22721377",
-     "label": "Left M1 occlusion"
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "mrn": "3083690",
-     "label": ""
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "mrn": "10614067",
-     "label": ""
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
+     "delta": 7,
+     "case": "P065",
      "mrn": "1852714",
-     "label": ""
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P066",
+     "mrn": "10614067",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P068",
+     "mrn": "3083690",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "C04",
+     "mrn": "2235482",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "C05",
+     "mrn": "22721377",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P074",
+     "mrn": "2255482",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P076",
+     "mrn": "22721377",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N69_03.jpg": {
    "date": "2024-12-16",
    "near": [
     {
-     "d": "2024-12-09",
+     "d": "2024-12-23",
      "delta": -7,
-     "case": "c04",
-     "mrn": "2235482",
-     "label": "Distal BA→SCA occlusion"
+     "case": "P078",
+     "mrn": "",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-16",
+     "delta": 0,
+     "case": "P099",
+     "mrn": "22627405",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-16",
+     "delta": 0,
+     "case": "P100",
+     "mrn": "21755294",
+     "label": "日期推測"
     },
     {
      "d": "2024-12-09",
-     "delta": -7,
-     "case": "c05",
-     "mrn": "22721377",
-     "label": "Left M1 occlusion"
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "mrn": "3083690",
-     "label": ""
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
-     "mrn": "10614067",
-     "label": ""
-    },
-    {
-     "d": "2024-12-09",
-     "delta": -7,
+     "delta": 7,
+     "case": "P065",
      "mrn": "1852714",
-     "label": ""
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P066",
+     "mrn": "10614067",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P068",
+     "mrn": "3083690",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "C04",
+     "mrn": "2235482",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "C05",
+     "mrn": "22721377",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P074",
+     "mrn": "2255482",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-09",
+     "delta": 7,
+     "case": "P076",
+     "mrn": "22721377",
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N73_01.jpg": {
    "date": "2026-11-23",
-   "near": []
+   "near": [],
+   "mrnConf": "none"
   },
   "general/n2_N73_02.jpg": {
    "date": "2026-11-23",
-   "near": [
-    {
-     "d": "2026-11-23",
-     "delta": 0,
-     "mrn": "1775685",
-     "label": "TAE"
-    }
-   ]
+   "near": [],
+   "mrnConf": "none"
   },
   "general/n2_N73_03.jpg": {
    "date": "2026-11-23",
-   "near": [
-    {
-     "d": "2026-11-23",
-     "delta": 0,
-     "mrn": "1775685",
-     "label": "TAE"
-    }
-   ]
+   "near": [],
+   "mrnConf": "none"
   },
   "general/n2_N73_04.jpg": {
    "date": "2026-11-23",
-   "near": [
-    {
-     "d": "2026-11-23",
-     "delta": 0,
-     "mrn": "1775685",
-     "label": "TAE"
-    }
-   ]
+   "near": [],
+   "mrnConf": "none"
   },
   "general/n2_N73_05.jpg": {
    "date": "2026-11-23",
-   "near": [
-    {
-     "d": "2026-11-23",
-     "delta": 0,
-     "mrn": "1775685",
-     "label": "TAE"
-    }
-   ]
+   "near": [],
+   "mrnConf": "none"
   },
   "general/n2_N73_06.jpg": {
    "date": "2026-11-23",
-   "near": [
-    {
-     "d": "2026-11-23",
-     "delta": 0,
-     "mrn": "1775685",
-     "label": "TAE"
-    }
-   ]
-  },
-  "general/n2_N8_01.jpg": {
-   "date": "2026-09-07",
-   "near": [
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
-    }
-   ]
+   "near": [],
+   "mrnConf": "none"
   },
   "general/n2_N8_02.mp4": {
    "date": "2026-09-07",
    "near": [
     {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
+     "d": "2026-09-14",
+     "delta": -7,
+     "case": "P021",
+     "mrn": "51085784",
+     "label": "日期推測"
     },
     {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
+     "d": "2026-09-14",
+     "delta": -7,
+     "case": "P097",
+     "mrn": "22352918",
+     "label": "日期推測"
     },
     {
      "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
+     "delta": 7,
+     "case": "P072",
      "mrn": "2086244",
-     "label": "TAE"
+     "label": "日期推測"
     }
-   ]
-  },
-  "general/n2_N8_03.jpg": {
-   "date": "2026-09-07",
-   "near": [
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
-    }
-   ]
-  },
-  "general/n2_N8_04.jpg": {
-   "date": "2026-09-07",
-   "near": [
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
-    }
-   ]
-  },
-  "general/n2_N8_05.jpg": {
-   "date": "2026-09-07",
-   "near": [
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
-    }
-   ]
-  },
-  "general/n2_N8_06.jpg": {
-   "date": "2026-09-07",
-   "near": [
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
-    }
-   ]
-  },
-  "general/n2_N8_07.jpg": {
-   "date": "2026-09-07",
-   "near": [
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
-    }
-   ]
-  },
-  "general/n2_N8_08.jpg": {
-   "date": "2026-09-07",
-   "near": [
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
-    {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
-    }
-   ]
+   ],
+   "mrnConf": "none"
   },
   "general/n2_N8_09.mp4": {
    "date": "2026-09-07",
    "near": [
     {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
+     "d": "2026-09-14",
+     "delta": -7,
+     "case": "P021",
+     "mrn": "51085784",
+     "label": "日期推測"
     },
     {
-     "d": "2026-09-07",
-     "delta": 0,
-     "mrn": "39066450",
-     "label": "DSA/coil"
+     "d": "2026-09-14",
+     "delta": -7,
+     "case": "P097",
+     "mrn": "22352918",
+     "label": "日期推測"
     },
     {
      "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
+     "delta": 7,
+     "case": "P072",
      "mrn": "2086244",
-     "label": "TAE"
+     "label": "日期推測"
     }
-   ]
+   ],
+   "mrnConf": "none"
   },
-  "general/n2_N8_10.jpg": {
+  "c01/01_report_carotid_angiography.jpg": {
+   "date": "2024-12-02",
+   "near": [
+    {
+     "d": "2024-12-02",
+     "delta": 0,
+     "case": "C01",
+     "mrn": "1293526",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "1293526",
+   "mrnConf": "high"
+  },
+  "c02/01_his_report.jpg": {
+   "date": "2024-12-02",
+   "near": [
+    {
+     "d": "2024-12-02",
+     "delta": 0,
+     "case": "C02",
+     "mrn": "3942186",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "3942186",
+   "mrnConf": "high"
+  },
+  "c03/01_his_report.jpg": {
+   "date": "2024-12-02",
+   "near": [
+    {
+     "d": "2024-12-02",
+     "delta": 0,
+     "case": "C03",
+     "mrn": "20314311",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "20314311",
+   "mrnConf": "high"
+  },
+  "c08/01_3d_ba_tip_aneurysm.jpg": {
+   "date": "2025-04-17",
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": -4,
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "病歷號推定"
+    }
+   ],
+   "mrn": "1458408",
+   "mrnConf": "medium"
+  },
+  "c08/02_3d_pacs.jpg": {
+   "date": "2025-04-17",
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": -4,
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "1458408",
+   "mrnConf": "high"
+  },
+  "c08/03_3d_pacs_lateral.jpg": {
+   "date": "2025-04-17",
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": -4,
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "1458408",
+   "mrnConf": "high"
+  },
+  "c08/04_3d_pacs_oblique.jpg": {
+   "date": "2025-04-17",
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": -4,
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "病歷號推定"
+    }
+   ],
+   "mrn": "1458408",
+   "mrnConf": "medium"
+  },
+  "c08/08_dsa_post_stent.jpg": {
+   "date": "2025-04-17",
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": -4,
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "病歷號推定"
+    }
+   ],
+   "mrn": "1458408",
+   "mrnConf": "medium"
+  },
+  "c08/09_dsa_screens_post_coil.jpg": {
+   "date": "2025-04-17",
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": -4,
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "病歷號推定"
+    }
+   ],
+   "mrn": "1458408",
+   "mrnConf": "medium"
+  },
+  "c09/01_mra_pacs.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": 0,
+     "case": "P063",
+     "mrn": "22380567",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "22380567",
+   "mrnConf": "high"
+  },
+  "c09/02_3d_cavernous_ica.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": 0,
+     "case": "P063",
+     "mrn": "22380567",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "22380567",
+   "mrnConf": "high"
+  },
+  "c09/03_dsa_screens.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": 0,
+     "case": "P063",
+     "mrn": "22380567",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "22380567",
+   "mrnConf": "high"
+  },
+  "c09/04_dsa_screens_room.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": 0,
+     "case": "P063",
+     "mrn": "22380567",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "22380567",
+   "mrnConf": "high"
+  },
+  "c09/12_3d_mpr.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": 0,
+     "case": "P063",
+     "mrn": "22380567",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "22380567",
+   "mrnConf": "high"
+  },
+  "c10/02_ct_pacs_worklist.jpg": {
+   "date": "2025-05-05",
+   "near": [],
+   "mrn": "22439466",
+   "mrnConf": "high"
+  },
+  "c13/02_his_report_embolization.jpg": {
+   "date": "2026-02-04",
+   "near": [],
+   "mrn": "92579923",
+   "mrnConf": "medium"
+  },
+  "c13/03_his_report_embolization_2.jpg": {
+   "date": "2026-02-04",
+   "near": [],
+   "mrn": "92579923",
+   "mrnConf": "medium"
+  },
+  "c13/04_his_report.jpg": {
+   "date": "2026-02-03",
+   "near": [],
+   "mrn": "92178901",
+   "mrnConf": "medium"
+  },
+  "general/01_dsa_pacs_ica.jpg": {
+   "date": "2025-03-27",
+   "near": [],
+   "mrn": "20122084",
+   "mrnConf": "high"
+  },
+  "general/02_dsa_pacs_4up.jpg": {
+   "date": "2025-01-10",
+   "near": [],
+   "mrn": "20122084",
+   "mrnConf": "high"
+  },
+  "general/03_dsa_series_list_cca_stent.jpg": {
+   "date": "2025-05-02",
+   "near": [],
+   "mrn": "4126286",
+   "mrnConf": "high"
+  },
+  "general/04_dsa_mechanical_thrombectomy.jpg": {
+   "date": "2025-04-30",
+   "near": [],
+   "mrn": "21236376",
+   "mrnConf": "high"
+  },
+  "general/06_3d_aneurysm.jpg": {
    "date": "2026-09-07",
    "near": [
     {
      "d": "2026-09-07",
      "delta": 0,
-     "mrn": "11006572",
-     "label": "TAE"
-    },
+     "case": null,
+     "mrn": "39066450",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "high"
+  },
+  "general/07_dsa_coiling.jpg": {
+   "date": "2026-09-07",
+   "near": [
     {
      "d": "2026-09-07",
      "delta": 0,
+     "case": null,
      "mrn": "39066450",
-     "label": "DSA/coil"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "39195895",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "22827361",
-     "label": "DSA"
-    },
-    {
-     "d": "2026-08-31",
-     "delta": -7,
-     "mrn": "2086244",
-     "label": "TAE"
+     "label": "病人清單 "
     }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "medium"
+  },
+  "general/08_dsa_screens.jpg": {
+   "date": "2026-09-07",
+   "near": [
+    {
+     "d": "2026-09-07",
+     "delta": 0,
+     "case": null,
+     "mrn": "39066450",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "medium"
+  },
+  "general/09_3d_flow_diverter_case.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2026-04-13",
+     "delta": 0,
+     "case": null,
+     "mrn": "78260",
+     "label": "病人清單 TAE"
+    }
+   ],
+   "mrn": "78260",
+   "mrnConf": "medium"
+  },
+  "general/10_dsa_3d_pacs.jpg": {
+   "date": "2026-04-09",
+   "near": [],
+   "mrn": "20982492",
+   "mrnConf": "high"
+  },
+  "general/11_dsa_lateral.jpg": {
+   "date": "2026-04-09",
+   "near": [
+    {
+     "d": "2026-08-31",
+     "delta": 144,
+     "case": null,
+     "mrn": "22827361",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "22827361",
+   "mrnConf": "high"
+  },
+  "general/14_3d_icad.jpg": {
+   "date": "2025-03-24",
+   "near": [
+    {
+     "d": "2025-03-24",
+     "delta": 0,
+     "case": "P058",
+     "mrn": "3533874",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "3533874",
+   "mrnConf": "high"
+  },
+  "general/17_dsa_pacs.jpg": {
+   "date": "2025-04-07",
+   "near": [],
+   "mrn": "20951955",
+   "mrnConf": "high"
+  },
+  "general/18_dsa_lateral.jpg": {
+   "date": "2025-02-24",
+   "near": [
+    {
+     "d": "2025-03-03",
+     "delta": -7,
+     "case": "P002",
+     "mrn": "39242485",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "39242485",
+   "mrnConf": "high"
+  },
+  "general/19_dsa_pacs.jpg": {
+   "date": "2025-02-07",
+   "near": [
+    {
+     "d": "2025-02-10",
+     "delta": -3,
+     "case": "P005",
+     "mrn": "22072961",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "22072961",
+   "mrnConf": "high"
+  },
+  "general/31_dsa_4up_ref.jpg": {
+   "date": "2026-09-07",
+   "near": [
+    {
+     "d": "2026-09-07",
+     "delta": 0,
+     "case": null,
+     "mrn": "39066450",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "medium"
+  },
+  "general/32_dsa_room_3d.jpg": {
+   "date": "2026-09-07",
+   "near": [
+    {
+     "d": "2026-09-07",
+     "delta": 0,
+     "case": null,
+     "mrn": "39066450",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "medium"
+  },
+  "general/33_device_wire_saline_bowl.jpg": {
+   "date": "2026-09-07",
+   "near": [
+    {
+     "d": "2026-09-07",
+     "delta": 0,
+     "case": null,
+     "mrn": "39066450",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "medium"
+  },
+  "general/34_dsa_4up.jpg": {
+   "date": "2026-09-07",
+   "near": [
+    {
+     "d": "2026-09-07",
+     "delta": 0,
+     "case": null,
+     "mrn": "39066450",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "medium"
+  },
+  "general/35_ct_pacs_brain.jpg": {
+   "date": "2026-09-06",
+   "near": [
+    {
+     "d": "2026-09-07",
+     "delta": 1,
+     "case": null,
+     "mrn": "39066450",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "39066450",
+   "mrnConf": "high"
+  },
+  "general/38_dsa_4up.jpg": {
+   "date": "2026-04-09",
+   "near": [
+    {
+     "d": "2026-08-31",
+     "delta": 144,
+     "case": null,
+     "mrn": "22827361",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "22827361",
+   "mrnConf": "high"
+  },
+  "general/44_report_pacs_embolization.jpg": {
+   "date": "2026-04-09",
+   "near": [
+    {
+     "d": "2026-08-31",
+     "delta": 144,
+     "case": null,
+     "mrn": "22827361",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "22827361",
+   "mrnConf": "high"
+  },
+  "general/46_dsa_ap.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2026-04-13",
+     "delta": 0,
+     "case": null,
+     "mrn": "78260",
+     "label": "病人清單 TAE"
+    }
+   ],
+   "mrn": "78260",
+   "mrnConf": "medium"
+  },
+  "general/48_dsa_lateral.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2026-04-13",
+     "delta": 0,
+     "case": null,
+     "mrn": "78260",
+     "label": "病人清單 TAE"
+    }
+   ],
+   "mrn": "78260",
+   "mrnConf": "medium"
+  },
+  "general/49_mri_sagittal_pacs.jpg": {
+   "date": "2026-04-04",
+   "near": [
+    {
+     "d": "2026-04-13",
+     "delta": 9,
+     "case": null,
+     "mrn": "02006899",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "2006899",
+   "mrnConf": "high"
+  },
+  "general/51_dsa_ap_late.jpg": {
+   "date": "2026-04-09",
+   "near": [
+    {
+     "d": "2026-08-31",
+     "delta": 144,
+     "case": null,
+     "mrn": "22827361",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "22827361",
+   "mrnConf": "high"
+  },
+  "general/53_mri_axial_pacs.jpg": {
+   "date": "2026-01-14",
+   "near": [],
+   "mrn": "11008886",
+   "mrnConf": "high"
+  },
+  "general/59_3d_pacs_4up.jpg": {
+   "date": null,
+   "near": [
+    {
+     "d": "2025-08-04",
+     "delta": 0,
+     "case": null,
+     "mrn": "00853454",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "00853454",
+   "mrnConf": "high"
+  },
+  "general/66_dsa_screens_eca.jpg": {
+   "date": "2025-08-04",
+   "near": [
+    {
+     "d": "2025-08-04",
+     "delta": 0,
+     "case": null,
+     "mrn": "20285674",
+     "label": "排程表 DSA"
+    },
+    {
+     "d": "2025-08-04",
+     "delta": 0,
+     "case": null,
+     "mrn": "00853454",
+     "label": "排程表 DSA"
+    },
+    {
+     "d": "2025-08-04",
+     "delta": 0,
+     "case": "P033",
+     "mrn": "37608736",
+     "label": "排程表 TAE"
+    },
+    {
+     "d": "2025-08-04",
+     "delta": 0,
+     "case": null,
+     "mrn": "22734339",
+     "label": "排程表 其他血管攝影"
+    },
+    {
+     "d": "2025-08-04",
+     "delta": 0,
+     "case": null,
+     "mrn": "22731910",
+     "label": "排程表 TAE"
+    }
+   ],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": []
+  },
+  "general/72_patient_list_n20_a3.jpg": {
+   "date": "2025-11-10",
+   "near": [
+    {
+     "d": "2025-11-10",
+     "delta": 0,
+     "case": null,
+     "mrn": "10180381",
+     "label": "排程表 DSA"
+    },
+    {
+     "d": "2025-11-10",
+     "delta": 0,
+     "case": null,
+     "mrn": "9601276",
+     "label": "排程表 DSA"
+    },
+    {
+     "d": "2025-11-10",
+     "delta": 0,
+     "case": "P038",
+     "mrn": "99165035",
+     "label": "排程表 TAE"
+    },
+    {
+     "d": "2025-11-10",
+     "delta": 0,
+     "case": "P036",
+     "mrn": "2864422",
+     "label": "排程表 DSA"
+    },
+    {
+     "d": "2025-11-10",
+     "delta": 0,
+     "case": null,
+     "mrn": "39075893",
+     "label": "排程表 "
+    },
+    {
+     "d": "2025-11-10",
+     "delta": 0,
+     "case": null,
+     "mrn": "20542681",
+     "label": "排程表 "
+    },
+    {
+     "d": "2025-11-10",
+     "delta": 0,
+     "case": null,
+     "mrn": "20006629",
+     "label": "排程表 "
+    }
+   ],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "10180381",
+    "99165035",
+    "2864422"
    ]
+  },
+  "general/76_3d_vr.jpg": {
+   "date": "2025-08-18",
+   "near": [
+    {
+     "d": "2025-08-18",
+     "delta": 0,
+     "case": "P048",
+     "mrn": "21023578",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "21023578",
+   "mrnConf": "high"
+  },
+  "general/102_dsa_pacs.jpg": {
+   "date": "2025-02-03",
+   "near": [
+    {
+     "d": "2025-02-03",
+     "delta": 0,
+     "case": null,
+     "mrn": "22724568",
+     "label": "病人清單 "
+    }
+   ],
+   "mrn": "22724568",
+   "mrnConf": "high"
+  },
+  "general/118_his_report.jpg": {
+   "date": "2024-12-02",
+   "near": [
+    {
+     "d": "2024-12-02",
+     "delta": 0,
+     "case": null,
+     "mrn": "20340244",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "20340244",
+   "mrnConf": "high"
+  },
+  "general/n2_N5_01.jpg": {
+   "date": "2026-10-19",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "11019303"
+   ]
+  },
+  "general/n2_N5_02.jpg": {
+   "date": "2026-10-19",
+   "near": [],
+   "mrnConf": "none"
+  },
+  "general/n2_N5_03.jpg": {
+   "date": "2026-10-19",
+   "near": [],
+   "mrn": "11015659",
+   "mrnConf": "high"
+  },
+  "general/n2_N6_01.jpg": {
+   "date": "2026-10-05",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22649487"
+   ]
+  },
+  "general/n2_N7_01.jpg": {
+   "date": "2026-08-17",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "1775685",
+    "22654369",
+    "22599765"
+   ]
+  },
+  "general/n2_N7_02.jpg": {
+   "date": "2026-01-19",
+   "near": [
+    {
+     "d": "2026-07-20",
+     "delta": 182,
+     "case": "C17",
+     "mrn": "22599765",
+     "label": "病人清單 DSA"
+    }
+   ],
+   "mrn": "22599765",
+   "mrnConf": "medium"
+  },
+  "general/n2_N7_03.jpg": {
+   "date": "2026-08-17",
+   "near": [
+    {
+     "d": "2026-08-17",
+     "delta": 0,
+     "case": "P027",
+     "mrn": "22654369",
+     "label": "日期推測"
+    },
+    {
+     "d": "2026-08-17",
+     "delta": 0,
+     "case": "P079",
+     "mrn": "1331880",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N17_01.jpg": {
+   "date": "2026-08-03",
+   "near": [
+    {
+     "d": "2026-08-03",
+     "delta": 0,
+     "case": "P020",
+     "mrn": "22176052",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N17_02.jpg": {
+   "date": "2026-08-03",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22597056",
+    "22176052"
+   ]
+  },
+  "general/n2_N17_03.jpg": {
+   "date": "2026-01-05",
+   "near": [
+    {
+     "d": "2026-01-05",
+     "delta": 0,
+     "case": "P009",
+     "mrn": "22597056",
+     "label": "病歷號相符"
+    }
+   ],
+   "mrn": "22597056",
+   "mrnConf": "high"
+  },
+  "general/n2_N17_04.jpg": {
+   "date": "2026-08-03",
+   "near": [
+    {
+     "d": "2026-08-03",
+     "delta": 0,
+     "case": "P020",
+     "mrn": "22176052",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N18_01.jpg": {
+   "date": "2026-08-10",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": []
+  },
+  "general/n2_N18_02.jpg": {
+   "date": "2026-08-10",
+   "near": [
+    {
+     "d": "2026-08-17",
+     "delta": -7,
+     "case": "P027",
+     "mrn": "22654369",
+     "label": "日期推測"
+    },
+    {
+     "d": "2026-08-17",
+     "delta": -7,
+     "case": "P079",
+     "mrn": "1331880",
+     "label": "日期推測"
+    },
+    {
+     "d": "2026-08-03",
+     "delta": 7,
+     "case": "P020",
+     "mrn": "22176052",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N24_01.jpg": {
+   "date": "2026-05-04",
+   "near": [],
+   "mrnConf": "none"
+  },
+  "general/n2_N24_02.jpg": {
+   "date": "2026-05-04",
+   "near": [],
+   "mrn": "22828848",
+   "mrnConf": "high"
+  },
+  "general/n2_N24_03.jpg": {
+   "date": "2026-02-13",
+   "near": [],
+   "mrn": "2173155",
+   "mrnConf": "high"
+  },
+  "general/n2_N24_04.jpg": {
+   "date": "2026-02-13",
+   "near": [],
+   "mrn": "2173155",
+   "mrnConf": "high"
+  },
+  "general/n2_N24_05.jpg": {
+   "date": "2026-05-04",
+   "near": [
+    {
+     "d": "2026-04-13",
+     "delta": -21,
+     "case": null,
+     "mrn": "78260",
+     "label": "病人清單 TAE"
+    }
+   ],
+   "mrn": "78260",
+   "mrnConf": "medium"
+  },
+  "general/n2_N24_06.jpg": {
+   "date": "2026-05-04",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "21506988"
+   ]
+  },
+  "general/n2_N24_07.jpg": {
+   "date": "2026-05-04",
+   "near": [],
+   "mrnConf": "none"
+  },
+  "general/n2_N24_08.jpg": {
+   "date": "2026-05-04",
+   "near": [],
+   "mrnConf": "none"
+  },
+  "general/n2_N33_01.jpg": {
+   "date": "2025-11-24",
+   "near": [
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P043",
+     "mrn": "8795031",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P098",
+     "mrn": "22593317",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N33_02.jpg": {
+   "date": "2025-11-24",
+   "near": [
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P043",
+     "mrn": "8795031",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P098",
+     "mrn": "22593317",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N33_03.jpg": {
+   "date": "2025-11-24",
+   "near": [
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P043",
+     "mrn": "8795031",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P098",
+     "mrn": "22593317",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N33_04.jpg": {
+   "date": "2025-11-24",
+   "near": [
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P043",
+     "mrn": "8795031",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P098",
+     "mrn": "22593317",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N33_05.jpg": {
+   "date": "2025-11-24",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "8795031",
+    "22593317"
+   ]
+  },
+  "general/n2_N33_06.jpg": {
+   "date": "2025-11-24",
+   "near": [
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P043",
+     "mrn": "8795031",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-11-24",
+     "delta": 0,
+     "case": "P098",
+     "mrn": "22593317",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N33_07.jpg": {
+   "date": "2025-11-23",
+   "near": [],
+   "mrn": "8005335",
+   "mrnConf": "high"
+  },
+  "general/n2_N37_01.jpg": {
+   "date": "2025-10-27",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": []
+  },
+  "general/n2_N38_01.jpg": {
+   "date": "2025-04-17",
+   "near": [
+    {
+     "d": "2025-04-21",
+     "delta": -4,
+     "case": "C08",
+     "mrn": "1458408",
+     "label": "病歷號推定"
+    }
+   ],
+   "mrn": "1458408",
+   "mrnConf": "medium"
+  },
+  "general/n2_N38_02.jpg": {
+   "date": "2025-10-20",
+   "near": [
+    {
+     "d": "2025-10-27",
+     "delta": -7,
+     "case": "P003",
+     "mrn": "22583166",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N38_03.jpg": {
+   "date": "2025-10-20",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22565464",
+    "1458408"
+   ]
+  },
+  "general/n2_N38_04.jpg": {
+   "date": "2025-10-20",
+   "near": [
+    {
+     "d": "2025-10-27",
+     "delta": -7,
+     "case": "P003",
+     "mrn": "22583166",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N39_01.jpg": {
+   "date": "2025-09-18",
+   "near": [],
+   "mrn": "4271351",
+   "mrnConf": "high"
+  },
+  "general/n2_N39_02.jpg": {
+   "date": "2025-09-22",
+   "near": [],
+   "kind": "roster",
+   "mrnConf": "roster",
+   "mrns": [
+    "22376365"
+   ]
+  },
+  "general/n2_N68_01.jpg": {
+   "date": "2024-12-25",
+   "near": [],
+   "mrn": "4524567",
+   "mrnConf": "high"
+  },
+  "general/n2_N68_02.jpg": {
+   "date": "2024-12-30",
+   "near": [
+    {
+     "d": "2025-01-06",
+     "delta": -7,
+     "case": "P008",
+     "mrn": "4547192",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-01-06",
+     "delta": -7,
+     "case": "P086",
+     "mrn": "22352918",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-23",
+     "delta": 7,
+     "case": "P078",
+     "mrn": "",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N68_03.jpg": {
+   "date": "2024-12-30",
+   "near": [],
+   "mrn": "1831391",
+   "mrnConf": "high"
+  },
+  "general/n2_N68_04.jpg": {
+   "date": "2024-12-30",
+   "near": [
+    {
+     "d": "2025-01-06",
+     "delta": -7,
+     "case": "P008",
+     "mrn": "4547192",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-01-06",
+     "delta": -7,
+     "case": "P086",
+     "mrn": "22352918",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-23",
+     "delta": 7,
+     "case": "P078",
+     "mrn": "",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
+  },
+  "general/n2_N68_05.jpg": {
+   "date": "2024-12-30",
+   "near": [
+    {
+     "d": "2025-01-06",
+     "delta": -7,
+     "case": "P008",
+     "mrn": "4547192",
+     "label": "日期推測"
+    },
+    {
+     "d": "2025-01-06",
+     "delta": -7,
+     "case": "P086",
+     "mrn": "22352918",
+     "label": "日期推測"
+    },
+    {
+     "d": "2024-12-23",
+     "delta": 7,
+     "case": "P078",
+     "mrn": "",
+     "label": "日期推測"
+    }
+   ],
+   "mrnConf": "none"
   }
  }
 }
