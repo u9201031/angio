@@ -408,7 +408,13 @@
     "n2_N68_05.jpg",
     "n2_N69_01.jpg",
     "n2_N69_02.jpg",
-    "n2_N69_03.jpg"
+    "n2_N69_03.jpg",
+    "n2_N73_01.jpg",
+    "n2_N73_02.jpg",
+    "n2_N73_03.jpg",
+    "n2_N73_04.jpg",
+    "n2_N73_05.jpg",
+    "n2_N73_06.jpg"
    ]
   }
  },
@@ -567,7 +573,13 @@
   "general/n2_N68_05.jpg": "#angio（2024-12-30）",
   "general/n2_N69_01.jpg": "#angio（2024-12-16）",
   "general/n2_N69_02.jpg": "#angio（2024-12-16）",
-  "general/n2_N69_03.jpg": "#angio（2024-12-16）"
+  "general/n2_N69_03.jpg": "#angio（2024-12-16）",
+  "general/n2_N73_01.jpg": "#angio 2026/11/23（2026-11-23）",
+  "general/n2_N73_02.jpg": "#angio 2026/11/23（2026-11-23）",
+  "general/n2_N73_03.jpg": "#angio 2026/11/23（2026-11-23）",
+  "general/n2_N73_04.jpg": "#angio 2026/11/23（2026-11-23）",
+  "general/n2_N73_05.jpg": "#angio 2026/11/23（2026-11-23）",
+  "general/n2_N73_06.jpg": "#angio 2026/11/23（2026-11-23）"
  },
  "related": {
   "general/n2_N9_01.jpg": {
@@ -4341,6 +4353,65 @@
      "delta": -7,
      "mrn": "1852714",
      "label": ""
+    }
+   ]
+  },
+  "general/n2_N73_01.jpg": {
+   "date": "2026-11-23",
+   "near": []
+  },
+  "general/n2_N73_02.jpg": {
+   "date": "2026-11-23",
+   "near": [
+    {
+     "d": "2026-11-23",
+     "delta": 0,
+     "mrn": "1775685",
+     "label": "TAE"
+    }
+   ]
+  },
+  "general/n2_N73_03.jpg": {
+   "date": "2026-11-23",
+   "near": [
+    {
+     "d": "2026-11-23",
+     "delta": 0,
+     "mrn": "1775685",
+     "label": "TAE"
+    }
+   ]
+  },
+  "general/n2_N73_04.jpg": {
+   "date": "2026-11-23",
+   "near": [
+    {
+     "d": "2026-11-23",
+     "delta": 0,
+     "mrn": "1775685",
+     "label": "TAE"
+    }
+   ]
+  },
+  "general/n2_N73_05.jpg": {
+   "date": "2026-11-23",
+   "near": [
+    {
+     "d": "2026-11-23",
+     "delta": 0,
+     "mrn": "1775685",
+     "label": "TAE"
+    }
+   ]
+  },
+  "general/n2_N73_06.jpg": {
+   "date": "2026-11-23",
+   "near": [
+    {
+     "d": "2026-11-23",
+     "delta": 0,
+     "mrn": "1775685",
+     "label": "TAE"
     }
    ]
   }
