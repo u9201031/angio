@@ -41,6 +41,8 @@ export interface MediaItem {
   date?: string
   key?: string
   near?: { d: string; delta: number; case?: string; mrn?: string; label: string }[]
+  imgMrn?: string
+  mrnConf?: string
 }
 
 export type ViewTab = 'cases' | 'pearls' | 'media' | 'plist'

@@ -120,7 +120,7 @@ export function mediaKind(name: string): 'image' | 'video' | null {
 interface Manifest {
   cases: Record<string, { folder: string; files: string[] }>
   captions?: Record<string, string>
-  related?: Record<string, { date: string; near: NonNullable<MediaItem['near']> }>
+  related?: Record<string, { date: string; near: NonNullable<MediaItem['near']>; mrn?: string; mrnConf?: string }>
 }
 
 export async function loadManifestMedia(): Promise<MediaItem[]> {
@@ -142,6 +142,8 @@ export async function loadManifestMedia(): Promise<MediaItem[]> {
         caption: manifest.captions?.[`${entry.folder}/${file}`],
         date: manifest.related?.[`${entry.folder}/${file}`]?.date,
         near: manifest.related?.[`${entry.folder}/${file}`]?.near,
+        imgMrn: manifest.related?.[`${entry.folder}/${file}`]?.mrn,
+        mrnConf: manifest.related?.[`${entry.folder}/${file}`]?.mrnConf,
       })
     }
   }
